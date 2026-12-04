@@ -1,17 +1,28 @@
 {
   "status": "ok",
-  "totalResults": 52,
+  "totalResults": 56,
   "articles": [
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Lenovo Retains Leading Position Among Companies in Hang Seng Corporate Sustainability Index Series",
+      "description": "Lenovo has maintained its inclusion in three indexes within the Hang Seng Corporate Sustainability Index Series following the 2026 annual review by Hang Seng Indexes, effective September 7, 2026.",
+      "url": "https://csrwire.com/press-release/lenovo-retains-leading-position-among-companies-hang-seng-corporate-sustainability-index/",
+      "publishedAt": "2026-12-03T11:05:00",
+      "content": "Lenovo has maintained its inclusion in three indexes within the Hang Seng Corporate Sustainability Index Series following the 2026 annual review by Hang Seng Indexes, effective September 7, 2026."
+    },
     {
       "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
-      "title": "EFRAG Reconsiders Lighter CSRD Sustainability Reporting Rules for Non-EU Companies",
-      "description": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability",
-      "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
-      "publishedAt": "2026-12-02T13:58:14",
-      "content": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability"
+      "title": "NatWest Launches Transition Loans to Fund Decarbonization Projects that Can’t Access Green Financing",
+      "description": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan",
+      "url": "https://www.esgtoday.com/natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing/?utm_source=rss&utm_medium=rss&utm_campaign=natwest-launches-transition-loans-to-fund-decarbonization-projects-that-cant-access-green-financing",
+      "publishedAt": "2026-12-03T10:49:56",
+      "content": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan"
     },
     {
       "source": {
@@ -23,17 +34,6 @@
       "url": "https://goodonyou.eco/sustainable-fashion-news-december-2026/",
       "publishedAt": "2026-12-01T18:00:28",
       "content": "November was a big month for climate spaces as COP31 took place but as Vogue Business reports, there was a lack of presence from the fashion industry."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Lenovo Earns Dual Leader Recognition for IT Sustainability in Latest ISG Provider Lens® Digital Sustainability Reports",
-      "description": "Lenovo announced that it has been named a Leader in the IT Solutions quadrant of the 2026 ISG Provider Lens® Digital Sustainability reports for both Europe and the United States.",
-      "url": "https://csrwire.com/press-release/lenovo-earns-dual-leader-recognition-it-sustainability-latest-isg-provider-lensr-digital/",
-      "publishedAt": "2026-12-01T09:05:00",
-      "content": "Lenovo announced that it has been named a Leader in the IT Solutions quadrant of the 2026 ISG Provider Lens® Digital Sustainability reports for both Europe and the United States."
     },
     {
       "source": {
@@ -51,44 +51,88 @@
         "name": "ESG Today"
       },
       "author": "ESG Today",
-      "title": "Ambienta Raises Over €2.5 Billion for European “Environmental Champions” Private Equity Fund",
-      "description": "Sustainability-focused European asset manager Ambienta announced that it has raised €2.5 billion (USD$2.7 billion) in",
-      "url": "https://www.esgtoday.com/ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=ambienta-raises-over-e2-5-billion-for-european-sustainable-champions-private-equity-fund",
-      "publishedAt": "2026-12-02T09:46:48",
-      "content": "Sustainability-focused European asset manager Ambienta announced that it has raised €2.5 billion (USD$2.7 billion) in"
+      "title": "EcoVadis Launches New Framework to Calculate ROI of Sustainable Procurement",
+      "description": "Sustainability ratings and solutions provider EcoVadis announced the release of the Value Framework, a new",
+      "url": "https://www.esgtoday.com/ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=ecovadis-launched-new-framework-to-calculate-roi-of-sustainable-procurement",
+      "publishedAt": "2026-12-03T16:18:16",
+      "content": "Sustainability ratings and solutions provider EcoVadis announced the release of the Value Framework, a new"
     },
     {
       "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
-      "title": "Are EU certification rules reducing organic cotton supply?",
-      "description": "Cotonea blames costly EU rules for falling organic cotton supply, but the evidence suggests cotton may be less affected We \nThe post Are EU certification rules reducing organic cotton supply? appea...",
-      "url": "https://www.ecotextile.com/2026120267818/news/features/are-eu-certification-rules-reducing-organic-cotton-supply/",
-      "publishedAt": "2026-12-02T11:51:01",
-      "content": "Cotonea blames costly EU rules for falling organic cotton supply, but the evidence suggests cotton may be less affected We \nThe post Are EU certification rules reducing organic cotton supply? appea..."
+      "title": "CDP recognises fashion groups’ climate efforts",
+      "description": "Kering, Lenzing and LVMH among those recognised by environmental disclosure body as only 6% of companies reach its ‘A List’ \nThe post CDP recognises fashion groups’ climate efforts appeared first o...",
+      "url": "https://www.ecotextile.com/2026120367866/news/environment/cdp-recognises-fashion-groups-climate-efforts/",
+      "publishedAt": "2026-12-03T12:06:15",
+      "content": "Kering, Lenzing and LVMH among those recognised by environmental disclosure body as only 6% of companies reach its ‘A List’ \nThe post CDP recognises fashion groups’ climate efforts appeared first o..."
     },
     {
       "source": {
-        "name": "ESG Today"
+        "name": "Climate Change News"
       },
-      "author": "ESG Today",
-      "title": "Eiffel Acquires U.S. Sustainable Infrastructure Investment Platform GDEV Management",
-      "description": "Paris-based sustainability and impact-focused asset manager Eiffel Investment Group announced Tuesday the acquisition of GDEV",
-      "url": "https://www.esgtoday.com/eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market/?utm_source=rss&utm_medium=rss&utm_campaign=eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market",
-      "publishedAt": "2026-12-01T16:04:54",
-      "content": "Paris-based sustainability and impact-focused asset manager Eiffel Investment Group announced Tuesday the acquisition of GDEV"
+      "author": "Climate Change News",
+      "title": "What’s on the climate calendar for December 2026?",
+      "description": "In the wake of a disappointing COP31, key talks on green shipping and the IPCC's next set of science reports may not make much progress, while the G20 summit is set to focus on \"energy abundance\"\nT...",
+      "url": "https://www.climatechangenews.com/2026/12/03/whats-on-the-climate-calendar-for-december-2026/",
+      "publishedAt": "2026-12-03T12:12:45",
+      "content": "In the wake of a disappointing COP31, key talks on green shipping and the IPCC's next set of science reports may not make much progress, while the G20 summit is set to focus on \"energy abundance\"\nT..."
     },
     {
       "source": {
-        "name": "ESG Today"
+        "name": "Ecotextile"
       },
-      "author": "ESG Today",
-      "title": "$10.5 Trillion Asset Owner Alliance Retains Net Zero Portfolio Commitment",
-      "description": "The Net-Zero Asset Owner Alliance announced the adoption by its signatories of a series of",
-      "url": "https://www.esgtoday.com/10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment/?utm_source=rss&utm_medium=rss&utm_campaign=10-5-trillion-asset-owner-alliance-retains-net-zero-portfolio-commitment",
-      "publishedAt": "2026-12-01T14:10:12",
-      "content": "The Net-Zero Asset Owner Alliance announced the adoption by its signatories of a series of"
+      "author": "Ecotextile",
+      "title": "Busana’s billion-dollar ambition embraces sustainability",
+      "description": "Sunil Shewakramani, CEO of Indonesia-based Busana Apparel Group, explores multi-country sourcing and says sustainability is now a ‘given’ In the \nThe post Busana’s billion-dollar ambition embraces ...",
+      "url": "https://www.ecotextile.com/2026120367869/news/features/busanas-billion-dollar-ambition-embraces-sustainability/",
+      "publishedAt": "2026-12-03T12:24:08",
+      "content": "Sunil Shewakramani, CEO of Indonesia-based Busana Apparel Group, explores multi-country sourcing and says sustainability is now a ‘given’ In the \nThe post Busana’s billion-dollar ambition embraces ..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Bangladesh supplier demands fairer climate financing",
+      "description": "Factory owner says brands’ pricing and payment practices undermine factory investment, calling for affordable finance and longer partnerships DHAKA — \nThe post Bangladesh supplier demands fairer cl...",
+      "url": "https://www.ecotextile.com/2026120367601/news/environment/bangladesh-supplier-demands-fairer-climate-financing/",
+      "publishedAt": "2026-12-03T12:00:13",
+      "content": "Factory owner says brands’ pricing and payment practices undermine factory investment, calling for affordable finance and longer partnerships DHAKA — \nThe post Bangladesh supplier demands fairer cl..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "description": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T17:14:10",
+      "content": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming."
+    },
+    {
+      "source": {
+        "name": "Climate Change News"
+      },
+      "author": "Climate Change News",
+      "title": "UN climate chief seeks bigger role in steering COP presidencies after Antalya disarray",
+      "description": "Simon Stiell wants UN climate officials' advice to shape COP hosts' negotiating strategies, as calls grow louder to overhaul how the annual summits are run\nThe post UN climate chief seeks bigger ro...",
+      "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
+      "publishedAt": "2026-12-03T16:37:35",
+      "content": "Simon Stiell wants UN climate officials' advice to shape COP hosts' negotiating strategies, as calls grow louder to overhaul how the annual summits are run\nThe post UN climate chief seeks bigger ro..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+      "description": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat added to costsComment: It’s time for Burnham to choose his poison at Thames WaterBusiness live – la...",
+      "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+      "publishedAt": "2026-12-03T10:13:41",
+      "content": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat added to costsComment: It’s time for Burnham to choose his poison at Thames WaterBusiness live – la..."
     },
     {
       "source": {
@@ -103,36 +147,25 @@
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "ESG Today"
       },
-      "author": "BBC",
-      "title": "Meet the people working to save NI's coastline from climate change",
-      "description": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T00:01:49",
-      "content": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "West Point Professor Says Academy Fired Him for Wanting to Teach the Truth About Climate Change",
-      "description": "In the 17 years Adam Kalkstein was a professor at the U.",
-      "url": "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/",
-      "publishedAt": "2026-12-02T10:00:00",
-      "content": "In the 17 years Adam Kalkstein was a professor at the U."
+      "author": "ESG Today",
+      "title": "HSBC Launches $1 Billion Energy Transition Finance Facility for Mexican Companies",
+      "description": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility, a new",
+      "url": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies",
+      "publishedAt": "2026-12-03T11:53:04",
+      "content": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility, a new"
     },
     {
       "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
-      "title": "New report reveals sporting goods jobs impact",
-      "description": "New profiles of India, Indonesia and Vietnam reveal the industry’s scale alongside trade barriers and rising sustainability demands BERN — \nThe post New report reveals sporting goods jobs impact ap...",
-      "url": "https://www.ecotextile.com/2026120267836/news/social-compliance-and-csr/new-report-reveals-sporting-goods-jobs-impact/",
-      "publishedAt": "2026-12-02T14:39:33",
-      "content": "New profiles of India, Indonesia and Vietnam reveal the industry’s scale alongside trade barriers and rising sustainability demands BERN — \nThe post New report reveals sporting goods jobs impact ap..."
+      "title": "Next Level Apparel joins living wage research body",
+      "description": "Next Level Apparel has joined the Anker Research Institute’s Corporate Sponsors Program, supporting independent research into living wages and sustainable \nThe post Next Level Apparel joins living ...",
+      "url": "https://www.ecotextile.com/2026120367851/radar/next-level-apparel-joins-living-wage-research-body/",
+      "publishedAt": "2026-12-03T10:31:30",
+      "content": "Next Level Apparel has joined the Anker Research Institute’s Corporate Sponsors Program, supporting independent research into living wages and sustainable \nThe post Next Level Apparel joins living ..."
     },
     {
       "source": {
@@ -169,14 +202,245 @@
     },
     {
       "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Bacardi and HITCH Partner to Encourage Planning of Safe Journeys Home  During Holiday Season",
+      "description": "Bacardi Limited, the largest privately held spirits company in the world, is bringing back its ‘Let Us Drive’ initiative in collaboration with HITCH, Bermuda’s local transportation booking platform...",
+      "url": "https://csrwire.com/press-release/bacardi-and-hitch-partner-encourage-planning-safe-journeys-home-during-holiday-season/",
+      "publishedAt": "2026-12-03T15:30:00",
+      "content": "Bacardi Limited, the largest privately held spirits company in the world, is bringing back its ‘Let Us Drive’ initiative in collaboration with HITCH, Bermuda’s local transportation booking platform..."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "EU Facilitates €120 Million Carbon Removal Investments from Buyers Including Deloitte, Salesforce",
+      "description": "The European Commission announced the first wave of signed and planned offtake agreements by corporate",
+      "url": "https://www.esgtoday.com/eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce/?utm_source=rss&utm_medium=rss&utm_campaign=eu-facilitates-e120-million-carbon-removal-investments-from-buyers-including-deloitte-salesforce",
+      "publishedAt": "2026-12-03T15:15:07",
+      "content": "The European Commission announced the first wave of signed and planned offtake agreements by corporate"
+    },
+    {
+      "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
-      "title": "Smart clothing listens to hearts and lungs",
-      "description": "Researchers in Singapore claim to have developed a washable electronic textile that continuously records heart and lung sounds SINGAPORE – \nThe post Smart clothing listens to hearts and lungs appea...",
-      "url": "https://www.ecotextile.com/2026120267842/news/materials-production-news/smart-clothing-listens-to-hearts-and-lungs/",
-      "publishedAt": "2026-12-02T17:14:03",
-      "content": "Researchers in Singapore claim to have developed a washable electronic textile that continuously records heart and lung sounds SINGAPORE – \nThe post Smart clothing listens to hearts and lungs appea..."
+      "title": "Suppliers back Pakistan Accord safety programme",
+      "description": "Pakistan’s supplier advisory board has reaffirmed its support for the Pakistan Accord, the workplace safety programme for the country’s garment \nThe post Suppliers back Pakistan Accord safety progr...",
+      "url": "https://www.ecotextile.com/2026120367875/radar/suppliers-back-pakistan-accord-safety-programme/",
+      "publishedAt": "2026-12-03T13:47:58",
+      "content": "Pakistan’s supplier advisory board has reaffirmed its support for the Pakistan Accord, the workplace safety programme for the country’s garment \nThe post Suppliers back Pakistan Accord safety progr..."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "PNC Commits Nearly $2 Million Over Two Years to Expand Colorado Gives Day's Impact",
+      "description": "The PNC Financial Services Group, Inc.",
+      "url": "https://csrwire.com/press-release/pnc-commits-nearly-2-million-over-two-years-expand-colorado-gives-days-impact/",
+      "publishedAt": "2026-12-03T13:30:00",
+      "content": "The PNC Financial Services Group, Inc."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "ECHA to target separate chemical registrations",
+      "description": "The European Chemicals Agency (ECHA) will extend compliance checks on companies that submit chemical registration data separately rather than jointly \nThe post ECHA to target separate chemical regi...",
+      "url": "https://www.ecotextile.com/2026120367859/radar/echa-to-target-separate-chemical-registrations/",
+      "publishedAt": "2026-12-03T11:08:57",
+      "content": "The European Chemicals Agency (ECHA) will extend compliance checks on companies that submit chemical registration data separately rather than jointly \nThe post ECHA to target separate chemical regi..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "ESCP expands worker helpline to Indonesia",
+      "description": "The Ethical Supply Chain Program (ESCP) has extended its Worker Helpline to Indonesia, bringing confidential support to workers at 93% \nThe post ESCP expands worker helpline to Indonesia appeared f...",
+      "url": "https://www.ecotextile.com/2026120367857/radar/escp-expands-worker-helpline-to-indonesia/",
+      "publishedAt": "2026-12-03T10:58:57",
+      "content": "The Ethical Supply Chain Program (ESCP) has extended its Worker Helpline to Indonesia, bringing confidential support to workers at 93% \nThe post ESCP expands worker helpline to Indonesia appeared f..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Recover and Cepovett partner on recycled cotton",
+      "description": "Recycled cotton producer Recover and French professional apparel group Cepovett have formed a partnership to scale recycled cotton in workwear.",
+      "url": "https://www.ecotextile.com/2026120367855/radar/recover-and-cepovett-partner-on-recycled-cotton/",
+      "publishedAt": "2026-12-03T10:38:35",
+      "content": "Recycled cotton producer Recover and French professional apparel group Cepovett have formed a partnership to scale recycled cotton in workwear."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Keysight Named One of Forbes' World's Best Employers 2026",
+      "description": "Keysight Technologies, Inc.",
+      "url": "https://csrwire.com/press-release/keysight-named-one-forbes-worlds-best-employers-2026/",
+      "publishedAt": "2026-12-03T10:20:00",
+      "content": "Keysight Technologies, Inc."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Cheap catalysts unlock nylon waste recycling",
+      "description": "Scientists recover up to 99% of nylon 6’s building block from dyed, blended waste without the use of solvents EVANSTON \nThe post Cheap catalysts unlock nylon waste recycling appeared first on Ecote...",
+      "url": "https://www.ecotextile.com/2026120367847/news/materials-production-news/cheap-catalysts-unlock-nylon-waste-recycling/",
+      "publishedAt": "2026-12-03T10:03:00",
+      "content": "Scientists recover up to 99% of nylon 6’s building block from dyed, blended waste without the use of solvents EVANSTON \nThe post Cheap catalysts unlock nylon waste recycling appeared first on Ecote..."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "LEGO Launches Battery Storage System to Expand Use of Solar Energy at New Plant",
+      "description": "The LEGO Group announced the official operation of a battery energy storage system at its",
+      "url": "https://www.esgtoday.com/lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant/?utm_source=rss&utm_medium=rss&utm_campaign=lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant",
+      "publishedAt": "2026-12-03T09:42:17",
+      "content": "The LEGO Group announced the official operation of a battery energy storage system at its"
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Giving Back, One Community at a Time",
+      "description": "Across Covia, employees are making a difference in their communities by taking advantage of the Covia Foundation's volunteer programs.",
+      "url": "https://csrwire.com/press-release/giving-back-one-community-time/",
+      "publishedAt": "2026-12-03T09:05:00",
+      "content": "Across Covia, employees are making a difference in their communities by taking advantage of the Covia Foundation's volunteer programs."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Royal Neighbors of America®: Every Movement Tells a Story",
+      "description": "For 30 years, Joedy Cook has led Ballet Quad Cities with a vision that reaches far beyond the stage.",
+      "url": "https://csrwire.com/press-release/royal-neighbors-americar-every-movement-tells-story/",
+      "publishedAt": "2026-12-03T09:05:00",
+      "content": "For 30 years, Joedy Cook has led Ballet Quad Cities with a vision that reaches far beyond the stage."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "In-Person Digital Wellness Programs Foster Healthy Tech Habits for Every Age",
+      "description": "Tech changes fast.",
+      "url": "https://csrwire.com/press-release/person-digital-wellness-programs-foster-healthy-tech-habits-every-age/",
+      "publishedAt": "2026-12-03T08:05:00",
+      "content": "Tech changes fast."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "description": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T06:01:06",
+      "content": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "description": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T00:56:00",
+      "content": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "description": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T22:41:31",
+      "content": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+      "description": "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into n...",
+      "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+      "publishedAt": "2026-12-03T20:46:30",
+      "content": "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into n..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "description": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T20:03:29",
+      "content": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Could Hot Bricks Make Data Centers Cleaner?",
+      "description": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The t...",
+      "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+      "publishedAt": "2026-12-03T14:00:00",
+      "content": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The t..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Thousands missing since Nepal flood disaster declared dead",
+      "description": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000Nepal has declared dead thousands of people who went missing during the catastrophic floods in August,...",
+      "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+      "publishedAt": "2026-12-03T10:29:57",
+      "content": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000Nepal has declared dead thousands of people who went missing during the catastrophic floods in August,..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Why Norway’s retailers are picking up the tab for coastal cleanups in one of the most remote places in the world",
+      "description": "The job of removing tonnes of plastic waste is being paid for by plastic bag sales.",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
+      "publishedAt": "2026-12-03T10:00:47",
+      "content": "The job of removing tonnes of plastic waste is being paid for by plastic bag sales."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+      "description": "The $485 million acquisition last month of nearly all of Laramie Energy’s oil and gas assets in western Colorado by Wexpro Co.",
+      "url": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+      "publishedAt": "2026-12-03T10:00:00",
+      "content": "The $485 million acquisition last month of nearly all of Laramie Energy’s oil and gas assets in western Colorado by Wexpro Co."
     },
     {
       "source": {
@@ -191,28 +455,6 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Sourcing shift deepens beyond China, says report",
-      "description": "Retailers are moving beyond China+1 strategies as they weigh factors such as tariff exposure and market proximity, TradeBeyond study concludes \nThe post Sourcing shift deepens beyond China, says re...",
-      "url": "https://www.ecotextile.com/2026120267840/news/fashion-retail/sourcing-shift-deepens-beyond-china-says-report/",
-      "publishedAt": "2026-12-02T15:52:04",
-      "content": "Retailers are moving beyond China+1 strategies as they weigh factors such as tariff exposure and market proximity, TradeBeyond study concludes \nThe post Sourcing shift deepens beyond China, says re..."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Epoch Biodesign restarts Spanish nylon plant",
-      "description": "Production resumes at facility to produce recycled nylon at industrial-scale as Epoch launches new brand Solamid LONDON – Biotechnology company \nThe post Epoch Biodesign restarts Spanish nylon plan...",
-      "url": "https://www.ecotextile.com/2026120267833/news/shows-events/epoch-biodesign-restarts-spanish-nylon-plant/",
-      "publishedAt": "2026-12-02T14:23:28",
-      "content": "Production resumes at facility to produce recycled nylon at industrial-scale as Epoch launches new brand Solamid LONDON – Biotechnology company \nThe post Epoch Biodesign restarts Spanish nylon plan..."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -221,50 +463,6 @@
       "url": "https://www.esgtoday.com/totalenergies-acquires-7-gw-solar-portfolio-from-enerparc/?utm_source=rss&utm_medium=rss&utm_campaign=totalenergies-acquires-7-gw-solar-portfolio-from-enerparc",
       "publishedAt": "2026-12-02T14:08:36",
       "content": "TotalEnergies announced that it has signed an agreement to acquire the assets of Enerparc, Germany’s"
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Captura Raises $20 Million to Remove CO2 from Ocean Water",
-      "description": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in",
-      "url": "https://www.esgtoday.com/captura-raises-20-million-to-remove-co2-from-ocean-water/?utm_source=rss&utm_medium=rss&utm_campaign=captura-raises-20-million-to-remove-co2-from-ocean-water",
-      "publishedAt": "2026-12-02T11:12:53",
-      "content": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in"
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "MAS launches venture arm Twinery Ventures",
-      "description": "MAS Holdings has launched Twinery Ventures, a corporate venture capital arm that will invest in early-stage apparel technologies.",
-      "url": "https://www.ecotextile.com/2026120267813/radar/mas-launches-venture-arm-twinery-ventures/",
-      "publishedAt": "2026-12-02T10:24:21",
-      "content": "MAS Holdings has launched Twinery Ventures, a corporate venture capital arm that will invest in early-stage apparel technologies."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Indonesia targets four million jobs",
-      "description": "Indonesia’s government aims to create four million jobs in labour-intensive manufacturing, with textiles at the centre of the plan.",
-      "url": "https://www.ecotextile.com/2026120267811/radar/indonesia-targets-four-million-jobs/",
-      "publishedAt": "2026-12-02T10:18:12",
-      "content": "Indonesia’s government aims to create four million jobs in labour-intensive manufacturing, with textiles at the centre of the plan."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Prada Group renames itself 1913 Group",
-      "description": "Prada Group has renamed itself 1913 Group with immediate effect.",
-      "url": "https://www.ecotextile.com/2026120267809/radar/prada-group-renames-itself-1913-group/",
-      "publishedAt": "2026-12-02T10:07:21",
-      "content": "Prada Group has renamed itself 1913 Group with immediate effect."
     },
     {
       "source": {
@@ -290,167 +488,13 @@
     },
     {
       "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Breaking the Energy Curve for The AI Supercycle",
-      "description": "When looking at Nokia’s emissions, 94% of Nokia’s total value chain greenhouse gas (GHG) emissions come from the customer use phase i.",
-      "url": "https://csrwire.com/press-release/breaking-energy-curve-ai-supercycle/",
-      "publishedAt": "2026-12-01T09:05:00",
-      "content": "When looking at Nokia’s emissions, 94% of Nokia’s total value chain greenhouse gas (GHG) emissions come from the customer use phase i."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "EIF at 25: Entergy, Ducks Unlimited Help Farmers Improve Wildlife Habitat",
-      "description": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund.",
-      "url": "https://csrwire.com/press-release/eif-25-entergy-ducks-unlimited-help-farmers-improve-wildlife-habitat/",
-      "publishedAt": "2026-11-30T11:35:00",
-      "content": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund."
-    },
-    {
-      "source": {
-        "name": "Climate Change News"
-      },
-      "author": "Climate Change News",
-      "title": "Flood-hit Nepal faces gap in climate solidarity after COP31 letdown",
-      "description": "A draft deal at the UN summit included a work programme on mountains and climate change, but that is now in limbo after the pact was abandoned\nThe post Flood-hit Nepal faces gap in climate solidari...",
-      "url": "https://www.climatechangenews.com/2026/11/27/flood-hit-nepal-faces-gap-in-global-climate-solidarity-after-cop31-letdown/",
-      "publishedAt": "2026-11-27T16:12:21",
-      "content": "A draft deal at the UN summit included a work programme on mountains and climate change, but that is now in limbo after the pact was abandoned\nThe post Flood-hit Nepal faces gap in climate solidari..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "New York Lawmakers Say the State’s Data Center Moratorium Doesn’t Go Far Enough",
-      "description": "Outside New York Gov.",
-      "url": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
-      "publishedAt": "2026-12-03T00:18:27",
-      "content": "Outside New York Gov."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
-      "description": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in south...",
-      "url": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation/",
-      "publishedAt": "2026-12-03T00:09:51",
-      "content": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in south..."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "What video is real and what's fake from California storm?",
-      "description": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
-      "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T23:24:12",
-      "content": "As footage of the flooding in southern California spread online, misleading videos have also been shared."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "What footage is real and what's fake from the California floods?",
-      "description": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
-      "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T23:02:26",
-      "content": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding."
-    },
-    {
-      "source": {
-        "name": "New York Times"
-      },
-      "author": "New York Times",
-      "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
-      "description": "The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.",
-      "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-      "publishedAt": "2026-12-02T21:38:17",
-      "content": "The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Public inquiry call after toxic waste documentary",
-      "description": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T20:27:07",
-      "content": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Surfers, sinkholes and rescue missions - California battered by storms",
-      "description": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
-      "url": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T16:27:36",
-      "content": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "November first month ever where average world temperature was 2C above preindustrial era",
-      "description": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temperature of more tha...",
-      "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
-      "publishedAt": "2026-12-02T14:56:32",
-      "content": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temperature of more tha..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Is Grand Theft Auto’s Florida Accurate?",
-      "description": "This week, I’m back in my home state of Florida both physically and virtually.",
-      "url": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate/",
-      "publishedAt": "2026-12-02T13:30:00",
-      "content": "This week, I’m back in my home state of Florida both physically and virtually."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
-      "description": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T11:31:35",
-      "content": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Trees in the wrong places can leave communities short of water",
-      "description": "Research from Peru suggests reforestation projects can do more harm than good by displacing native grasslandsPlanting trees in the wrong places can do more harm than good. A study from the Peruvian...",
-      "url": "https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis",
-      "publishedAt": "2026-12-02T06:00:22",
-      "content": "Research from Peru suggests reforestation projects can do more harm than good by displacing native grasslandsPlanting trees in the wrong places can do more harm than good. A study from the Peruvian..."
-    },
-    {
-      "source": {
         "name": "New York Times"
       },
       "author": "New York Times",
       "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
       "description": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
       "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "publishedAt": "2026-12-01T20:57:25",
+      "publishedAt": "2026-12-01T20:57:26",
       "content": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack."
     },
     {
@@ -477,58 +521,91 @@
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "The Guardian"
       },
-      "author": "BBC",
-      "title": "England's waste mountains are growing. Why are they so hard to stop?",
-      "description": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-02T01:19:35",
-      "content": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?"
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "description": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-01T20:00:58",
-      "content": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours."
+      "author": "The Guardian",
+      "title": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
+      "description": "Research by Animal Law Foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislationMore than 90% of British farms were not inspected by authorities last year, accord...",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections",
+      "publishedAt": "2026-12-03T06:00:43",
+      "content": "Research by Animal Law Foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislationMore than 90% of British farms were not inspected by authorities last year, accord..."
     },
     {
       "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
-      "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
-      "description": "Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homesA third of England’s critical infrastructure including roads, railways and power stations are...",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
-      "publishedAt": "2026-12-01T11:16:03",
-      "content": "Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homesA third of England’s critical infrastructure including roads, railways and power stations are..."
+      "title": "Lightning strikes could increase 140% as world heats up, study finds",
+      "description": "New forecast says global incidence of cloud-to-ground lightning could soar by end of centuryAs the world heats up, lightning could strike more than twice as often, a study has revealed. The new num...",
+      "url": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+      "publishedAt": "2026-12-03T06:00:42",
+      "content": "New forecast says global incidence of cloud-to-ground lightning could soar by end of centuryAs the world heats up, lightning could strike more than twice as often, a study has revealed. The new num..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "She bought her dream home – then found out it’s falling off a cliff. Should she have been allowed to buy it?",
+      "description": "Lynn Sweet paid £145,000 for her four-bedroom cottage in August.",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
+      "publishedAt": "2026-12-03T05:00:41",
+      "content": "Lynn Sweet paid £145,000 for her four-bedroom cottage in August."
     },
     {
       "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "A Dam Outside Birmingham Could Collapse, Experts Have Said. Hundreds of People Are at Risk.",
-      "description": "The Dam Next Door: First in a series about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama.",
-      "url": "https://insideclimatenews.org/news/01122026/alabama-lake-purdy-dam-failure-risk/",
-      "publishedAt": "2026-12-01T10:00:00",
-      "content": "The Dam Next Door: First in a series about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama."
+      "title": "New York Lawmakers Say the State’s Data Center Moratorium Doesn’t Go Far Enough",
+      "description": "Outside New York Gov.",
+      "url": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
+      "publishedAt": "2026-12-03T00:18:27",
+      "content": "Outside New York Gov."
     },
     {
       "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "A Lack of Data on Rusting Rivers Means We Don’t Know the Risk to Fish",
-      "description": "On her very first day of fieldwork for her doctorate, biogeochemist and graduate student Taylor Evinger was already in a helicopter, flying from her team’s base camp in Kotzebue, Alaska, to samplin...",
-      "url": "https://insideclimatenews.org/news/01122026/alaska-rivers-climate-threats/",
-      "publishedAt": "2026-12-01T09:50:00",
-      "content": "On her very first day of fieldwork for her doctorate, biogeochemist and graduate student Taylor Evinger was already in a helicopter, flying from her team’s base camp in Kotzebue, Alaska, to samplin..."
+      "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
+      "description": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in south...",
+      "url": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation/",
+      "publishedAt": "2026-12-03T00:09:51",
+      "content": "Scientists at the University of Iowa say they’ve detected no airborne lead plume or deposited lead particles following a controversial detonation of nearly five tons of degraded explosives in south..."
+    },
+    {
+      "source": {
+        "name": "Good On You"
+      },
+      "author": "Good On You",
+      "title": "Chunky knit sweaters for cosy season",
+      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
+      "url": "https://goodonyou.eco/chunky-knit-sweaters/",
+      "publishedAt": "2026-12-02T23:00:09",
+      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
+    },
+    {
+      "source": {
+        "name": "New York Times"
+      },
+      "author": "New York Times",
+      "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
+      "description": "The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.",
+      "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
+      "publishedAt": "2026-12-02T21:38:17",
+      "content": "The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Is Grand Theft Auto’s Florida Accurate?",
+      "description": "This week, I’m back in my home state of Florida both physically and virtually.",
+      "url": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate/",
+      "publishedAt": "2026-12-02T13:30:00",
+      "content": "This week, I’m back in my home state of Florida both physically and virtually."
     },
     {
       "source": {
@@ -540,39 +617,6 @@
       "url": "https://www.climatechangenews.com/2026/12/01/rethink-subsidies-to-help-nature-not-harm-it-countries-urged/",
       "publishedAt": "2026-12-01T09:32:06",
       "content": "Economic incentives often encourage deforestation, overfishing and fossil fuel use, but instead of scrapping subsidies entirely, governments could reform them to foster nature-positive practices\nTh..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "‘Water surrounds us’: residents try to turn tide on one of UK’s most flooded streets",
-      "description": "As fears grow their properties will become uninsurable, Worcester homeowners are finding novel ways to keep the floods outGreg Harrison was in Spain the first time he learned his home had been floo...",
-      "url": "https://www.theguardian.com/money/2026/dec/01/uk-flooding-worcester-residents-weather-risk-home-insurance",
-      "publishedAt": "2026-12-01T05:00:14",
-      "content": "As fears grow their properties will become uninsurable, Worcester homeowners are finding novel ways to keep the floods outGreg Harrison was in Spain the first time he learned his home had been floo..."
-    },
-    {
-      "source": {
-        "name": "New York Times"
-      },
-      "author": "New York Times",
-      "title": "California Cities Are Adding Extra Insurance Against El Niño",
-      "description": "Communities are looking for quicker access to recovery money in the face of a super El Niño and shrinking federal help.",
-      "url": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
-      "publishedAt": "2026-11-30T16:59:38",
-      "content": "Communities are looking for quicker access to recovery money in the face of a super El Niño and shrinking federal help."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
-      "description": "Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 eventA pine forest will take root in west London next year when a new Chelsea flower show garden celebr...",
-      "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
-      "publishedAt": "2026-11-30T11:28:34",
-      "content": "Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 eventA pine forest will take root in west London next year when a new Chelsea flower show garden celebr..."
     }
   ]
 }
