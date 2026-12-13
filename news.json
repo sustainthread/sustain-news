@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 41,
+  "totalResults": 51,
   "articles": [
     {
       "source": {
@@ -48,14 +48,47 @@
     },
     {
       "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "EIF at 25: Entergy Mississippi Powers Green Pedestrian Trail Through Jackson",
+      "description": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund.",
+      "url": "https://csrwire.com/press-release/eif-25-entergy-mississippi-powers-green-pedestrian-trail-through-jackson/",
+      "publishedAt": "2026-12-10T16:45:00",
+      "content": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund."
+    },
+    {
+      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
-      "title": "California Extends Corporate Climate Reporting Reliefs to Give Companies More Time to Prepare",
-      "description": "The California Air Resources Board (CARB), the regulator charged with developing and enforcing the state’s",
-      "url": "https://www.esgtoday.com/california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare",
-      "publishedAt": "2026-12-10T11:00:08",
-      "content": "The California Air Resources Board (CARB), the regulator charged with developing and enforcing the state’s"
+      "title": "ESG Today: Week in Review",
+      "description": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally –",
+      "url": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
+      "publishedAt": "2026-12-13T12:29:00",
+      "content": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally –"
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+      "description": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry.",
+      "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
+      "publishedAt": "2026-12-13T10:00:00",
+      "content": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Spain IP Enforcement Action Reinforces the Need to Protect Innovation, Fair Markets and Europe's Climate Goals",
+      "description": "Chemours applauds the recent enforcement action in Seville, Spain, in which Spanish authorities sealed approximately two tonnes of suspected IP-infringing refrigerants pending further judicial proc...",
+      "url": "https://csrwire.com/press-release/spain-ip-enforcement-action-reinforces-need-protect-innovation-fair-markets-and-europes/",
+      "publishedAt": "2026-12-11T10:20:00",
+      "content": "Chemours applauds the recent enforcement action in Seville, Spain, in which Spanish authorities sealed approximately two tonnes of suspected IP-infringing refrigerants pending further judicial proc..."
     },
     {
       "source": {
@@ -70,47 +103,25 @@
     },
     {
       "source": {
-        "name": "Climate Change News"
-      },
-      "author": "Climate Change News",
-      "title": "High court rules New Zealand’s climate plan is too weak",
-      "description": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget \nThe post High court rules New Zealand’s climate...",
-      "url": "https://www.climatechangenews.com/2026/12/10/high-court-rules-new-zealands-climate-plan-is-too-weak/",
-      "publishedAt": "2026-12-10T17:51:20",
-      "content": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget \nThe post High court rules New Zealand’s climate..."
-    },
-    {
-      "source": {
-        "name": "Good On You"
-      },
-      "author": "Good On You",
-      "title": "The 10 top-rated more sustainable beauty brands (and 10 ‘We Avoid’) from 2026",
-      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
-      "url": "https://goodonyou.eco/best-and-worst-beauty-brands/",
-      "publishedAt": "2026-12-09T23:04:16",
-      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
-      "title": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
-      "description": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive",
-      "url": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss&utm_medium=rss&utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
-      "publishedAt": "2026-12-09T12:51:43",
-      "content": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive"
+      "title": "California Extends Corporate Climate Reporting Reliefs to Give Companies More Time to Prepare",
+      "description": "The California Air Resources Board (CARB), the regulator charged with developing and enforcing the state’s",
+      "url": "https://www.esgtoday.com/california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare",
+      "publishedAt": "2026-12-10T11:00:08",
+      "content": "The California Air Resources Board (CARB), the regulator charged with developing and enforcing the state’s"
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "CSRWire"
       },
-      "author": "Inside Climate News",
-      "title": "The Story of the World’s Largest Wildlife Crossing",
-      "description": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb.  The world’s largest wildlife crossing offi...",
-      "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
-      "publishedAt": "2026-12-12T09:55:00",
-      "content": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb.  The world’s largest wildlife crossing offi..."
+      "author": "CSRWire",
+      "title": "Atlanta Leads in Innovative, Sustainable Infrastructure",
+      "description": "The Atlanta Department of Transportation recently announced completion of two additional resurfacing projects using rubber modified asphalt on Fayetteville Road and North Avenue.",
+      "url": "https://csrwire.com/press-release/atlanta-leads-innovative-sustainable-infrastructure/",
+      "publishedAt": "2026-12-10T08:00:00",
+      "content": "The Atlanta Department of Transportation recently announced completion of two additional resurfacing projects using rubber modified asphalt on Fayetteville Road and North Avenue."
     },
     {
       "source": {
@@ -136,14 +147,25 @@
     },
     {
       "source": {
-        "name": "ESG Today"
+        "name": "Climate Change News"
       },
-      "author": "ESG Today",
-      "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
-      "description": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards",
-      "url": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss&utm_medium=rss&utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
-      "publishedAt": "2026-12-10T16:27:07",
-      "content": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards"
+      "author": "Climate Change News",
+      "title": "High court rules New Zealand’s climate plan is too weak",
+      "description": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget \nThe post High court rules New Zealand’s climate...",
+      "url": "https://www.climatechangenews.com/2026/12/10/high-court-rules-new-zealands-climate-plan-is-too-weak/",
+      "publishedAt": "2026-12-10T17:51:20",
+      "content": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget \nThe post High court rules New Zealand’s climate..."
+    },
+    {
+      "source": {
+        "name": "Good On You"
+      },
+      "author": "Good On You",
+      "title": "The 10 top-rated more sustainable beauty brands (and 10 ‘We Avoid’) from 2026",
+      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
+      "url": "https://goodonyou.eco/best-and-worst-beauty-brands/",
+      "publishedAt": "2026-12-09T23:04:16",
+      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
     },
     {
       "source": {
@@ -172,55 +194,77 @@
         "name": "The Guardian"
       },
       "author": "The Guardian",
-      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-      "description": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has u...",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-      "publishedAt": "2026-12-12T15:00:37",
-      "content": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has u..."
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "description": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuckThis July, emergency responders rescued a hiker off Carson Peak after he had fal...",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "publishedAt": "2026-12-13T15:00:07",
+      "content": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuckThis July, emergency responders rescued a hiker off Carson Peak after he had fal..."
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "New York Times"
       },
-      "author": "Inside Climate News",
-      "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
-      "description": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak.",
-      "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
-      "publishedAt": "2026-12-12T10:00:00",
-      "content": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak."
+      "author": "New York Times",
+      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+      "description": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.",
+      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+      "publishedAt": "2026-12-13T14:56:17",
+      "content": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material."
     },
     {
       "source": {
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T07:12:44",
-      "content": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
+      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T13:57:23",
+      "content": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "BBC"
       },
-      "author": "The Guardian",
-      "title": "Salmon lice ads, steak offsetting, saving abattoirs: can the new tactics of vegan pragmatists win over meat-eaters?",
-      "description": "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to abolishIn May, i...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics",
-      "publishedAt": "2026-12-12T06:00:29",
-      "content": "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to abolishIn May, i..."
+      "author": "BBC",
+      "title": "Rare species of spider found in Wales for the first time",
+      "description": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T12:50:20",
+      "content": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-13T02:25:54",
+      "content": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
     },
     {
       "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
-      "description": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed.",
-      "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
-      "publishedAt": "2026-12-11T22:24:30",
-      "content": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed."
+      "title": "The Story of the World’s Largest Wildlife Crossing",
+      "description": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb.  The world’s largest wildlife crossing offi...",
+      "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
+      "publishedAt": "2026-12-12T09:55:00",
+      "content": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb.  The world’s largest wildlife crossing offi..."
+    },
+    {
+      "source": {
+        "name": "Triple Pundit"
+      },
+      "author": "Triple Pundit",
+      "title": "Local Opposition Costs Developers Billions As Data Center Emissions Rise Worldwide",
+      "description": "Local lawmakers, activists, and concerned community members in the U.",
+      "url": "https://triplepundit.com/2026/data-center-emissions-local-opposition/",
+      "publishedAt": "2026-12-11T18:48:06",
+      "content": "Local lawmakers, activists, and concerned community members in the U."
     },
     {
       "source": {
@@ -290,6 +334,17 @@
     },
     {
       "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "On Universal Health Coverage Day, Smile Train Calls on Governments to Include Cleft Care in National Health Plans",
+      "description": "Smile Train invests in local health systems with a network of more than 20,000 medical professionals across 75+ countries, so people born with clefts can access free, comprehensive care closer to h...",
+      "url": "https://csrwire.com/press-release/universal-health-coverage-day-smile-train-calls-governments-include-cleft-care-national-health/",
+      "publishedAt": "2026-12-11T10:15:00",
+      "content": "Smile Train invests in local health systems with a network of more than 20,000 medical professionals across 75+ countries, so people born with clefts can access free, comprehensive care closer to h..."
+    },
+    {
+      "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
@@ -298,6 +353,94 @@
       "url": "https://www.theguardian.com/environment/2026/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas",
       "publishedAt": "2026-12-11T07:00:50",
       "content": "In this week’s newsletter: The US, Russia and Saudi Arabia have been accused of weaponising science and holding hostage the progress in key climate conversations.• Don’t get Down to Earth delivered..."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
+      "description": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards",
+      "url": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss&utm_medium=rss&utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
+      "publishedAt": "2026-12-10T16:27:07",
+      "content": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards"
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "description": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has u...",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+      "publishedAt": "2026-12-12T15:00:37",
+      "content": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirrorDeath Valley national park, famed for its dramatic and harsh desert landscapes, has u..."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+      "description": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak.",
+      "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
+      "publishedAt": "2026-12-12T10:00:00",
+      "content": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T07:12:44",
+      "content": "A stone building and an old cottage are being renovated to make them better homes for rare bats."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+      "description": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed.",
+      "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+      "publishedAt": "2026-12-11T22:24:30",
+      "content": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
+      "description": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya.",
+      "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
+      "publishedAt": "2026-12-11T10:00:00",
+      "content": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T06:02:24",
+      "content": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
+      "description": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the...",
+      "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/",
+      "publishedAt": "2026-12-10T22:44:27",
+      "content": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the..."
     },
     {
       "source": {
@@ -345,113 +488,80 @@
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "CSRWire"
       },
-      "author": "BBC",
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T17:06:23",
-      "content": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+      "author": "CSRWire",
+      "title": "Lenovo Earns Multiple Leader Positions and Rising Star Designation in 2026 Future of Work Evaluations by Information Services Group",
+      "description": "As AI reshapes the digital workplace, enterprises are under growing pressure to improve employee productivity while reducing the complexity of IT operations and controlling costs.",
+      "url": "https://csrwire.com/press-release/lenovo-earns-multiple-leader-positions-and-rising-star-designation-2026-future-work/",
+      "publishedAt": "2026-12-10T10:05:00",
+      "content": "As AI reshapes the digital workplace, enterprises are under growing pressure to improve employee productivity while reducing the complexity of IT operations and controlling costs."
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "CSRWire"
       },
-      "author": "Inside Climate News",
-      "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
-      "description": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya.",
-      "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
-      "publishedAt": "2026-12-11T10:00:00",
-      "content": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya."
+      "author": "CSRWire",
+      "title": "Verizon AI Skills for America: Your AI Journey Starts Here",
+      "description": "Free online courses to help you learn and use AI tools with confidence.",
+      "url": "https://csrwire.com/press-release/verizon-ai-skills-america-your-ai-journey-starts-here/",
+      "publishedAt": "2026-12-10T09:05:00",
+      "content": "Free online courses to help you learn and use AI tools with confidence."
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "CSRWire"
       },
-      "author": "BBC",
-      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-      "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T06:02:24",
-      "content": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century."
+      "author": "CSRWire",
+      "title": "Hiring for the Season Ahead: A Candidate-First Approach at Georgia-Pacific",
+      "description": "When a growing talent need called for a different approach, recruiters and operations teams came together to reimagine the hiring process.",
+      "url": "https://csrwire.com/press-release/hiring-season-ahead-candidate-first-approach-georgia-pacific/",
+      "publishedAt": "2026-12-10T09:00:00",
+      "content": "When a growing talent need called for a different approach, recruiters and operations teams came together to reimagine the hiring process."
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "CSRWire"
       },
-      "author": "Inside Climate News",
-      "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
-      "description": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the...",
-      "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/",
-      "publishedAt": "2026-12-10T22:44:27",
-      "content": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the..."
+      "author": "CSRWire",
+      "title": "Henkel Volunteers: A Shared Passion to Make a Difference",
+      "description": "On International Volunteer Day, we celebrate Henkel volunteers and all volunteers who give their time, energy and passion to help people and the planet to thrive.",
+      "url": "https://csrwire.com/press-release/henkel-volunteers-shared-passion-make-difference/",
+      "publishedAt": "2026-12-09T14:05:00",
+      "content": "On International Volunteer Day, we celebrate Henkel volunteers and all volunteers who give their time, energy and passion to help people and the planet to thrive."
     },
     {
       "source": {
-        "name": "New York Times"
+        "name": "CSRWire"
       },
-      "author": "New York Times",
-      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
-      "description": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.",
-      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-      "publishedAt": "2026-12-10T22:22:20",
-      "content": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material."
+      "author": "CSRWire",
+      "title": "Three Lessons From the Field as Afterschool Educators Bring AI Literacy to Life",
+      "description": "At a summer program in Dayton, Ohio, a lesson on Harriet Tubman began as many might expect: with a book.",
+      "url": "https://csrwire.com/press-release/three-lessons-field-afterschool-educators-bring-ai-literacy-life/",
+      "publishedAt": "2026-12-09T12:05:00",
+      "content": "At a summer program in Dayton, Ohio, a lesson on Harriet Tubman began as many might expect: with a book."
     },
     {
       "source": {
-        "name": "New York Times"
+        "name": "CSRWire"
       },
-      "author": "New York Times",
-      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
-      "description": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
-      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-      "publishedAt": "2026-12-10T17:36:49",
-      "content": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide."
+      "author": "CSRWire",
+      "title": "2027 Look Ahead: Leadership That Holds Under Pressure",
+      "description": "Affordability, AI, divided government, and social tension are reshaping business in 2027.",
+      "url": "https://csrwire.com/press-release/2027-look-ahead-leadership-holds-under-pressure/",
+      "publishedAt": "2026-12-09T11:00:00",
+      "content": "Affordability, AI, divided government, and social tension are reshaping business in 2027."
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "Triple Pundit"
       },
-      "author": "Inside Climate News",
-      "title": "What to Expect, From Good to Dreadful, Under the New Permitting Law",
-      "description": "The new federal permitting reform bill has become law, and now the implementation begins.",
-      "url": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act/",
-      "publishedAt": "2026-12-10T14:00:00",
-      "content": "The new federal permitting reform bill has become law, and now the implementation begins."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Second terminal to reopen at Holyhead Port in the new year",
-      "description": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T12:09:06",
-      "content": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T09:53:36",
-      "content": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
-      "description": "Global temperatures expected to average 1.",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
-      "publishedAt": "2026-12-10T00:01:12",
-      "content": "Global temperatures expected to average 1."
+      "author": "Triple Pundit",
+      "title": "How World Athletics Is Tracking the Air Runners Breathe",
+      "description": "World Athletics has deployed air quality sensors at major city marathons and track events over the past few years, with the aim of leveraging competitive running to monitor city air and push for po...",
+      "url": "https://triplepundit.com/2026/world-athletics-air-pollution-monitoring-marathons-relays-running/",
+      "publishedAt": "2026-12-07T17:31:20",
+      "content": "World Athletics has deployed air quality sensors at major city marathons and track events over the past few years, with the aim of leveraging competitive running to monitor city air and push for po..."
     }
   ]
 }
