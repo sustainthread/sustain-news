@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "totalResults": 54,
+  "totalResults": 47,
   "articles": [
     {
       "source": {
-        "name": "Good On You"
+        "name": "Ecotextile"
       },
-      "author": "Good On You",
-      "title": "More sustainable fashion brand offers this December 2026",
-      "description": "Feature image: Jyoti – Fair Works.",
-      "url": "https://goodonyou.eco/good-offers-wrap/",
-      "publishedAt": "2026-12-15T21:00:45",
-      "content": "Feature image: Jyoti – Fair Works."
+      "author": "Ecotextile",
+      "title": "EU off track on 2030 green targets",
+      "description": "The EU is likely to miss most of its 2030 environment and climate goals, according to the European Environment Agency \nThe post EU off track on 2030 green targets appeared first on Ecotextile News.",
+      "url": "https://www.ecotextile.com/2026121768195/radar/eu-off-track-on-2030-green-targets/",
+      "publishedAt": "2026-12-17T10:16:23",
+      "content": "The EU is likely to miss most of its 2030 environment and climate goals, according to the European Environment Agency \nThe post EU off track on 2030 green targets appeared first on Ecotextile News."
     },
     {
       "source": {
@@ -26,6 +26,28 @@
     },
     {
       "source": {
+        "name": "Good On You"
+      },
+      "author": "Good On You",
+      "title": "More sustainable fashion brand offers this December 2026",
+      "description": "Feature image: Jyoti – Fair Works.",
+      "url": "https://goodonyou.eco/good-offers-wrap/",
+      "publishedAt": "2026-12-15T21:00:45",
+      "content": "Feature image: Jyoti – Fair Works."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "EU Circular Economy Act targets textiles",
+      "description": "The European Commission unveiled its Circular Economy Act on 15th December.",
+      "url": "https://www.ecotextile.com/2026121768205/radar/eu-circular-economy-act-targets-textiles/",
+      "publishedAt": "2026-12-17T11:44:32",
+      "content": "The European Commission unveiled its Circular Economy Act on 15th December."
+    },
+    {
+      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -34,17 +56,6 @@
       "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-circular-economy-act",
       "publishedAt": "2026-12-16T10:43:26",
       "content": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the"
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "New environment minister appointed to tackle climate change challenge",
-      "description": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T19:30:30",
-      "content": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change."
     },
     {
       "source": {
@@ -59,6 +70,17 @@
     },
     {
       "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
+      "description": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program,",
+      "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/?utm_source=rss&utm_medium=rss&utm_campaign=australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries",
+      "publishedAt": "2026-12-17T10:14:15",
+      "content": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program,"
+    },
+    {
+      "source": {
         "name": "BBC"
       },
       "author": "BBC",
@@ -70,14 +92,25 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
+        "name": "The Guardian"
       },
-      "author": "Ecotextile",
-      "title": "China pollution data reforms could impact textiles",
-      "description": "Proposed national rules would extend controls over automated pollution monitoring to regulated enterprises across industries, including textiles  BEIJING – China \nThe post China pollution data refo...",
-      "url": "https://www.ecotextile.com/2026121668162/news/legislation/china-pollution-data-reforms-could-impact-textiles/",
-      "publishedAt": "2026-12-16T13:50:35",
-      "content": "Proposed national rules would extend controls over automated pollution monitoring to regulated enterprises across industries, including textiles  BEIJING – China \nThe post China pollution data refo..."
+      "author": "The Guardian",
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "description": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringin...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "publishedAt": "2026-12-17T05:00:05",
+      "content": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringin..."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Southern Power Donates $2 Million to Sun to Shell Fund for Desert Tortoise Conservation",
+      "description": "Southern Power today announced a $2 million donation to the University of California, Davis to advance conservation efforts for the threatened Mojave Desert tortoise and support research that promo...",
+      "url": "https://csrwire.com/press-release/southern-power-donates-2-million-sun-shell-fund-desert-tortoise-conservation/",
+      "publishedAt": "2026-12-16T11:40:00",
+      "content": "Southern Power today announced a $2 million donation to the University of California, Davis to advance conservation efforts for the threatened Mojave Desert tortoise and support research that promo..."
     },
     {
       "source": {
@@ -114,36 +147,80 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "Ecotextile"
       },
-      "author": "Inside Climate News",
-      "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-      "description": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests.",
-      "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-      "publishedAt": "2026-12-14T20:09:53",
-      "content": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests."
-    },
-    {
-      "source": {
-        "name": "Good On You"
-      },
-      "author": "Good On You",
-      "title": "50+ more sustainable ideas for Christmas gifts and holiday presents",
-      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
-      "url": "https://goodonyou.eco/sustainable-christmas-gifts/",
-      "publishedAt": "2026-12-13T23:00:07",
-      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
+      "author": "Ecotextile",
+      "title": "India launches old-clothes-to-yarn recycling project",
+      "description": "India’s Ministry of Textiles is working with Dutch non-profit IDH to turn old clothes into yarn in three textile clusters.",
+      "url": "https://www.ecotextile.com/2026121768206/radar/india-launches-old-clothes-to-yarn-recycling-project/",
+      "publishedAt": "2026-12-17T11:39:25",
+      "content": "India’s Ministry of Textiles is working with Dutch non-profit IDH to turn old clothes into yarn in three textile clusters."
     },
     {
       "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
-      "title": "AAFA, FLA urge Bangladesh PM to release union leaders",
-      "description": "Letter to Bangladesh prime minister calls for immediate release of two detained garment trade union officials WASHINGTON DC – The \nThe post AAFA, FLA urge Bangladesh PM to release union leaders app...",
-      "url": "https://www.ecotextile.com/2026121668178/news/social-compliance-and-csr/aafa-fla-urge-bangladesh-pm-to-release-union-leaders/",
-      "publishedAt": "2026-12-16T16:19:25",
-      "content": "Letter to Bangladesh prime minister calls for immediate release of two detained garment trade union officials WASHINGTON DC – The \nThe post AAFA, FLA urge Bangladesh PM to release union leaders app..."
+      "title": "CBE JU final call targets textiles",
+      "description": "The Circular Bio-based Europe Joint Undertaking (CBE JU) will offer €117.",
+      "url": "https://www.ecotextile.com/2026121768203/radar/cbe-ju-final-call-targets-textiles/",
+      "publishedAt": "2026-12-17T10:54:41",
+      "content": "The Circular Bio-based Europe Joint Undertaking (CBE JU) will offer €117."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "BlockTexx swaps gas for heat pumps",
+      "description": "Australian textile-to-textile recycler wins government co-funding to electrify the hot water system at its Queensland plant LOGANHOLME — Australian textile \nThe post BlockTexx swaps gas for heat pu...",
+      "url": "https://www.ecotextile.com/2026121768191/news/environment/blocktexx-swaps-gas-for-heat-pumps/",
+      "publishedAt": "2026-12-17T09:49:34",
+      "content": "Australian textile-to-textile recycler wins government co-funding to electrify the hot water system at its Queensland plant LOGANHOLME — Australian textile \nThe post BlockTexx swaps gas for heat pu..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Corn-based filter removes 90% of PFAS",
+      "description": "A corn-based filter removed an average of 90% of PFAS from sewage water in a Dutch trial, but costs remain \nThe post Corn-based filter removes 90% of PFAS appeared first on Ecotextile News.",
+      "url": "https://www.ecotextile.com/2026121768187/radar/corn-based-filter-removes-90-of-pfas/",
+      "publishedAt": "2026-12-17T09:15:06",
+      "content": "A corn-based filter removed an average of 90% of PFAS from sewage water in a Dutch trial, but costs remain \nThe post Corn-based filter removes 90% of PFAS appeared first on Ecotextile News."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "EU and India sign zero-duty textiles deal",
+      "description": "The EU and India has this week signed a free trade agreement in Brussels, giving Indian textiles and clothing zero-duty \nThe post EU and India sign zero-duty textiles deal appeared first on Ecotext...",
+      "url": "https://www.ecotextile.com/2026121768185/radar/eu-and-india-sign-zero-duty-textiles-deal/",
+      "publishedAt": "2026-12-17T09:11:44",
+      "content": "The EU and India has this week signed a free trade agreement in Brussels, giving Indian textiles and clothing zero-duty \nThe post EU and India sign zero-duty textiles deal appeared first on Ecotext..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Crocs removes bio-circular clog claim",
+      "description": "Footwear brand drops 25% bio-circular claim from its website as Dutch advertising complaint looms over mass balance BROOMFIELD – US \nThe post Crocs removes bio-circular clog claim appeared first on...",
+      "url": "https://www.ecotextile.com/2026121668183/news/fashion-retail/crocs-removes-bio-circular-clog-claim/",
+      "publishedAt": "2026-12-16T18:22:38",
+      "content": "Footwear brand drops 25% bio-circular claim from its website as Dutch advertising complaint looms over mass balance BROOMFIELD – US \nThe post Crocs removes bio-circular clog claim appeared first on..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T16:45:38",
+      "content": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie."
     },
     {
       "source": {
@@ -155,17 +232,6 @@
       "url": "https://www.esgtoday.com/fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project/?utm_source=rss&utm_medium=rss&utm_campaign=fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project",
       "publishedAt": "2026-12-16T15:54:48",
       "content": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment"
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "NGO demands Bangladesh worker probe",
-      "description": "Fortify Rights calls for independent inquiry into garment worker’s death and alleged violence against wage protesters DHAKA — Fortify Rights \nThe post NGO demands Bangladesh worker probe appeared f...",
-      "url": "https://www.ecotextile.com/2026121668173/news/social-compliance-and-csr/ngo-demands-bangladesh-worker-probe/",
-      "publishedAt": "2026-12-16T15:11:32",
-      "content": "Fortify Rights calls for independent inquiry into garment worker’s death and alleged violence against wage protesters DHAKA — Fortify Rights \nThe post NGO demands Bangladesh worker probe appeared f..."
     },
     {
       "source": {
@@ -191,39 +257,6 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "ZDHC targets chemicals in metal trims",
-      "description": "The ZDHC Foundation has published Version 1 of its Metal Electroplating Pre-implementation Chemical Guide, extending chemical controls to metal trims \nThe post ZDHC targets chemicals in metal trims...",
-      "url": "https://www.ecotextile.com/2026121668166/radar/zdhc-targets-chemicals-in-metal-trims/",
-      "publishedAt": "2026-12-16T13:43:32",
-      "content": "The ZDHC Foundation has published Version 1 of its Metal Electroplating Pre-implementation Chemical Guide, extending chemical controls to metal trims \nThe post ZDHC targets chemicals in metal trims..."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "NGL secures funding for bacterial leather",
-      "description": "Spanish start-up NGL has raised €2.",
-      "url": "https://www.ecotextile.com/2026121668163/radar/ngl-secures-funding-for-bacterial-leather/",
-      "publishedAt": "2026-12-16T13:35:29",
-      "content": "Spanish start-up NGL has raised €2."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "OVS lifts sales despite weak market",
-      "description": "Italian retailer OVS grew net sales 7.5% to €1.34 billion ($1.6 billion) in the nine months to 31st October, despite \nThe post OVS lifts sales despite weak market appeared first on Ecotextile News.",
-      "url": "https://www.ecotextile.com/2026121668155/radar/ovs-lifts-sales-despite-weak-market/",
-      "publishedAt": "2026-12-16T12:57:45",
-      "content": "Italian retailer OVS grew net sales 7.5% to €1.34 billion ($1.6 billion) in the nine months to 31st October, despite \nThe post OVS lifts sales despite weak market appeared first on Ecotextile News."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -232,94 +265,6 @@
       "url": "https://www.esgtoday.com/bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group/?utm_source=rss&utm_medium=rss&utm_campaign=bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group",
       "publishedAt": "2026-12-16T12:49:11",
       "content": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables"
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Oeko-Tex aligns new chemical limits with ZDHC",
-      "description": "Oeko-Tex revises its Eco Passport restricted substance list for 2027, aligning it with ZDHC MRSL 4.",
-      "url": "https://www.ecotextile.com/2026121668150/news/dyes-chemicals/oeko-tex-aligns-new-chemical-limits-with-zdhc/",
-      "publishedAt": "2026-12-16T11:59:14",
-      "content": "Oeko-Tex revises its Eco Passport restricted substance list for 2027, aligning it with ZDHC MRSL 4."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Gap cuts 124 headquarters jobs",
-      "description": "Gap Inc. is cutting 124 jobs at its San Francisco headquarters, including six senior executive roles, according to a notice \nThe post Gap cuts 124 headquarters jobs appeared first on Ecotextile News.",
-      "url": "https://www.ecotextile.com/2026121668148/radar/gap-cuts-124-headquarters-jobs/",
-      "publishedAt": "2026-12-16T11:13:16",
-      "content": "Gap Inc. is cutting 124 jobs at its San Francisco headquarters, including six senior executive roles, according to a notice \nThe post Gap cuts 124 headquarters jobs appeared first on Ecotextile News."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "description": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter const...",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-      "publishedAt": "2026-12-16T11:01:36",
-      "content": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter const..."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Korean researchers speed up dye removal",
-      "description": "UNIST team links pores inside activated carbon to filter textile dye from wastewater up to 3.6 times faster ULSAN — \nThe post Korean researchers speed up dye removal appeared first on Ecotextile News.",
-      "url": "https://www.ecotextile.com/2026121668145/news/materials-production-news/korean-researchers-speed-up-dye-removal/",
-      "publishedAt": "2026-12-16T10:58:10",
-      "content": "UNIST team links pores inside activated carbon to filter textile dye from wastewater up to 3.6 times faster ULSAN — \nThe post Korean researchers speed up dye removal appeared first on Ecotextile News."
-    },
-    {
-      "source": {
-        "name": "New York Times"
-      },
-      "author": "New York Times",
-      "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
-      "description": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
-      "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
-      "publishedAt": "2026-12-15T19:58:18",
-      "content": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over."
-    },
-    {
-      "source": {
-        "name": "Triple Pundit"
-      },
-      "author": "Triple Pundit",
-      "title": "Nutritious Grocery Shopping On a Budget, Powered by Science",
-      "description": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U.",
-      "url": "https://triplepundit.com/2026/nutritious-grocery-shopping-budget/",
-      "publishedAt": "2026-12-15T17:41:02",
-      "content": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U."
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
-      "description": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million)",
-      "url": "https://www.esgtoday.com/ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle/?utm_source=rss&utm_medium=rss&utm_campaign=ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle",
-      "publishedAt": "2026-12-15T14:57:39",
-      "content": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million)"
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
-      "description": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board",
-      "url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
-      "publishedAt": "2026-12-15T14:17:00",
-      "content": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board"
     },
     {
       "source": {
@@ -337,132 +282,99 @@
         "name": "Good On You"
       },
       "author": "Good On You",
-      "title": "The 10 top-rated more sustainable beauty brands (and 10 ‘We Avoid’) from 2026",
+      "title": "50+ more sustainable ideas for Christmas gifts and holiday presents",
       "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
-      "url": "https://goodonyou.eco/best-and-worst-beauty-brands/",
-      "publishedAt": "2026-12-09T23:04:16",
+      "url": "https://goodonyou.eco/sustainable-christmas-gifts/",
+      "publishedAt": "2026-12-13T23:00:07",
       "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
     },
     {
       "source": {
-        "name": "Good On You"
+        "name": "BBC"
       },
-      "author": "Good On You",
-      "title": "Good On You’s year in review: our 2026 highlights",
-      "description": "For Good On You, 2026 was about expanding our ratings coverage and tech offering to help more people make better choices.",
-      "url": "https://goodonyou.eco/good-on-you-2026-highlights/",
-      "publishedAt": "2026-12-16T10:14:22",
-      "content": "For Good On You, 2026 was about expanding our ratings coverage and tech offering to help more people make better choices."
+      "author": "BBC",
+      "title": "2026 will be UK's hottest year on record",
+      "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T07:12:25",
+      "content": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "description": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecastGet our breaking news email, free app or daily news podcastThe ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+      "publishedAt": "2026-12-17T06:45:48",
+      "content": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecastGet our breaking news email, free app or daily news podcastThe ..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+      "description": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plansPermission has been granted for “mini-fracking” of gas on the site of a potential ...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+      "publishedAt": "2026-12-17T06:00:06",
+      "content": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plansPermission has been granted for “mini-fracking” of gas on the site of a potential ..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "description": "Average mean temperature expected to be about 10.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "publishedAt": "2026-12-17T00:01:58",
+      "content": "Average mean temperature expected to be about 10."
     },
     {
       "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
-      "description": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two ...",
-      "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
-      "publishedAt": "2026-12-16T09:55:00",
-      "content": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two ..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-      "description": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections.",
-      "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
-      "publishedAt": "2026-12-16T09:50:00",
-      "content": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-16T06:21:05",
-      "content": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+      "description": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December.",
+      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+      "publishedAt": "2026-12-16T23:54:39",
+      "content": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December."
     },
     {
       "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
-      "title": "Dramatic rise in pigs slaughtered using ‘cruel’ gassing method prompts call for ban",
-      "description": "Ninety-three per cent of pigs stunned with carbon dioxide before slaughter in England and Wales, compared with just over 50% in 2013The proportion of pigs subjected to a controversial slaughter met...",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
-      "publishedAt": "2026-12-16T06:00:32",
-      "content": "Ninety-three per cent of pigs stunned with carbon dioxide before slaughter in England and Wales, compared with just over 50% in 2013The proportion of pigs subjected to a controversial slaughter met..."
+      "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
+      "description": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuityFoxes are no newcomers to London, having colonised the capital more than 90 yea...",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
+      "publishedAt": "2026-12-16T18:11:18",
+      "content": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuityFoxes are no newcomers to London, having colonised the capital more than 90 yea..."
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "CSRWire"
       },
-      "author": "The Guardian",
-      "title": "Country diary: Feeding upside down? It’s a piece of cake for a grey squirrel | Claire Stares",
-      "description": "Langstone, Hampshire: They are dominating the bird feeders, in part due to their unique physiology, which enables all manner of eating techniquesMoving the bird feeders from the rowan tree to the h...",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/country-diary-feeding-upside-down-its-a-piece-of-cake-for-a-grey-squirrel",
-      "publishedAt": "2026-12-16T05:30:29",
-      "content": "Langstone, Hampshire: They are dominating the bird feeders, in part due to their unique physiology, which enables all manner of eating techniquesMoving the bird feeders from the rowan tree to the h..."
+      "author": "CSRWire",
+      "title": "Direct Relief to Supply Medicines for UNHCR Refugee Health Programs",
+      "description": "The collaboration combines Direct Relief's ability to mobilize high-volume medical aid with UNHCR's global footprint and operational capacity to help ensure access to essential medicines and medica...",
+      "url": "https://csrwire.com/press-release/direct-relief-supply-medicines-unhcr-refugee-health-programs/",
+      "publishedAt": "2026-12-16T10:20:00",
+      "content": "The collaboration combines Direct Relief's ability to mobilize high-volume medical aid with UNHCR's global footprint and operational capacity to help ensure access to essential medicines and medica..."
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "Triple Pundit"
       },
-      "author": "The Guardian",
-      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-      "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfiresAreas protected for wildlife and biodi...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-      "publishedAt": "2026-12-16T05:00:30",
-      "content": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfiresAreas protected for wildlife and biodi..."
-    },
-    {
-      "source": {
-        "name": "New York Times"
-      },
-      "author": "New York Times",
-      "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
-      "description": "The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.",
-      "url": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
-      "publishedAt": "2026-12-16T01:19:58",
-      "content": "The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
-      "description": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stewAs the sunlight pokes through the towering beech trees, ...",
-      "url": "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
-      "publishedAt": "2026-12-16T00:18:40",
-      "content": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stewAs the sunlight pokes through the towering beech trees, ..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-      "description": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effectAndy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance aft...",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-      "publishedAt": "2026-12-15T18:40:27",
-      "content": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effectAndy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance aft..."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Ursid meteor shower to light up the night sky this week",
-      "description": "How, when and where can I best view the Ursid meteor shower?",
-      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T16:26:57",
-      "content": "How, when and where can I best view the Ursid meteor shower?"
+      "author": "Triple Pundit",
+      "title": "Nutritious Grocery Shopping On a Budget, Powered by Science",
+      "description": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U.",
+      "url": "https://triplepundit.com/2026/nutritious-grocery-shopping-budget/",
+      "publishedAt": "2026-12-15T17:41:02",
+      "content": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U."
     },
     {
       "source": {
@@ -510,58 +422,80 @@
     },
     {
       "source": {
-        "name": "CSRWire"
+        "name": "Good On You"
       },
-      "author": "CSRWire",
-      "title": "WELL London Summit 2026: Elevating Human Health and Business Value Across Europe, the Middle East and Africa",
-      "description": "The flagship WELL 2026 London Summit, hosted at HSBC’s Canary Wharf headquarters, brought together 200 healthy building champions, building performance innovators and real estate executives from ac...",
-      "url": "https://csrwire.com/press-release/well-london-summit-2026-elevating-human-health-and-business-value-across-europe-middle-east/",
-      "publishedAt": "2026-12-14T09:35:00",
-      "content": "The flagship WELL 2026 London Summit, hosted at HSBC’s Canary Wharf headquarters, brought together 200 healthy building champions, building performance innovators and real estate executives from ac..."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Powering Faster, More Reliable Services for 41,000 Students",
-      "description": "With Everpure™ solutions, Utah Valley University achieved 20 times faster response times for Oracle Database systems behind registration, records, and payroll, keeping essential services running.",
-      "url": "https://csrwire.com/press-release/powering-faster-more-reliable-services-41000-students/",
-      "publishedAt": "2026-12-14T09:05:00",
-      "content": "With Everpure™ solutions, Utah Valley University achieved 20 times faster response times for Oracle Database systems behind registration, records, and payroll, keeping essential services running."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "description": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T13:46:54",
-      "content": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T04:14:31",
-      "content": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
+      "author": "Good On You",
+      "title": "Good On You’s year in review: our 2026 highlights",
+      "description": "For Good On You, 2026 was about expanding our ratings coverage and tech offering to help more people make better choices.",
+      "url": "https://goodonyou.eco/good-on-you-2026-highlights/",
+      "publishedAt": "2026-12-16T10:14:22",
+      "content": "For Good On You, 2026 was about expanding our ratings coverage and tech offering to help more people make better choices."
     },
     {
       "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "El costo tóxico de quemar residuos plásticos",
-      "description": "Read this article in English.",
-      "url": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-      "publishedAt": "2026-12-14T22:23:02",
-      "content": "Read this article in English."
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+      "description": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two ...",
+      "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+      "publishedAt": "2026-12-16T09:55:00",
+      "content": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two ..."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "description": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections.",
+      "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+      "publishedAt": "2026-12-16T09:50:00",
+      "content": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T06:21:05",
+      "content": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+    },
+    {
+      "source": {
+        "name": "New York Times"
+      },
+      "author": "New York Times",
+      "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
+      "description": "The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.",
+      "url": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
+      "publishedAt": "2026-12-16T01:19:58",
+      "content": "The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
+      "description": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stewAs the sunlight pokes through the towering beech trees, ...",
+      "url": "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
+      "publishedAt": "2026-12-16T00:18:40",
+      "content": "Rise in bear encounters pushes some villages to rethink their relationship with the animals – serving up the meat in broths, skewers and stewAs the sunlight pokes through the towering beech trees, ..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "description": "How, when and where can I best view the Ursid meteor shower?",
+      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T16:26:57",
+      "content": "How, when and where can I best view the Ursid meteor shower?"
     },
     {
       "source": {
@@ -573,17 +507,6 @@
       "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
       "publishedAt": "2026-12-14T15:49:50",
       "content": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
-      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T08:12:34",
-      "content": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
     },
     {
       "source": {
