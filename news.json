@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 40,
+  "totalResults": 49,
   "articles": [
     {
       "source": {
@@ -26,17 +26,6 @@
     },
     {
       "source": {
-        "name": "Good On You"
-      },
-      "author": "Good On You",
-      "title": "More sustainable fashion brand offers this December 2026",
-      "description": "Feature image: Jyoti – Fair Works.",
-      "url": "https://goodonyou.eco/good-offers-wrap/",
-      "publishedAt": "2026-12-16T21:00:45",
-      "content": "Feature image: Jyoti – Fair Works."
-    },
-    {
-      "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
@@ -45,6 +34,17 @@
       "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
       "publishedAt": "2026-12-18T06:00:04",
       "content": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or natureCutting energy bills, building low-carbon council houses, reducing train fares and helping North ..."
+    },
+    {
+      "source": {
+        "name": "Good On You"
+      },
+      "author": "Good On You",
+      "title": "More sustainable fashion brand offers this December 2026",
+      "description": "Feature image: Jyoti – Fair Works.",
+      "url": "https://goodonyou.eco/good-offers-wrap/",
+      "publishedAt": "2026-12-16T21:00:45",
+      "content": "Feature image: Jyoti – Fair Works."
     },
     {
       "source": {
@@ -67,6 +67,28 @@
       "url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
       "publishedAt": "2026-12-17T12:00:05",
       "content": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million"
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "EIF at 25: Entergy New Orleans Supports Greener Options for Mardi Gras",
+      "description": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund.",
+      "url": "https://csrwire.com/press-release/eif-25-entergy-new-orleans-supports-greener-options-mardi-gras/",
+      "publishedAt": "2026-12-17T07:00:00",
+      "content": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+      "description": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal y...",
+      "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "publishedAt": "2026-12-20T09:55:00",
+      "content": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal y..."
     },
     {
       "source": {
@@ -103,17 +125,6 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "H&M urges brands to price renewables",
-      "description": "H&M’s sustainability manager says sourcing renewable electricity must be built into supplier prices as the industry waits too long for \nThe post H&M urges brands to price renewables appeared first ...",
-      "url": "https://www.ecotextile.com/2026121868223/news/shows-events/hm-urges-brands-to-price-renewables/",
-      "publishedAt": "2026-12-18T13:11:32",
-      "content": "H&M’s sustainability manager says sourcing renewable electricity must be built into supplier prices as the industry waits too long for \nThe post H&M urges brands to price renewables appeared first ..."
-    },
-    {
-      "source": {
         "name": "BBC"
       },
       "author": "BBC",
@@ -125,36 +136,25 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
+        "name": "CSRWire"
       },
-      "author": "Ecotextile",
-      "title": "Bangladesh mills upcycle cooling fans",
-      "description": "Retrofitting ceiling fans with brushless motors is cutting factory electricity use by more than half, with a 15-month payback period \nThe post Bangladesh mills upcycle cooling fans appeared first o...",
-      "url": "https://www.ecotextile.com/2026121868233/news/environment/bangladesh-mills-upcycle-cooling-fans/",
-      "publishedAt": "2026-12-18T15:52:21",
-      "content": "Retrofitting ceiling fans with brushless motors is cutting factory electricity use by more than half, with a 15-month payback period \nThe post Bangladesh mills upcycle cooling fans appeared first o..."
+      "author": "CSRWire",
+      "title": "Southern Power Donates $2 Million to Sun to Shell Fund for Desert Tortoise Conservation",
+      "description": "Southern Power today announced a $2 million donation to the University of California, Davis to advance conservation efforts for the threatened Mojave Desert tortoise and support research that promo...",
+      "url": "https://csrwire.com/press-release/southern-power-donates-2-million-sun-shell-fund-desert-tortoise-conservation/",
+      "publishedAt": "2026-12-16T11:40:00",
+      "content": "Southern Power today announced a $2 million donation to the University of California, Davis to advance conservation efforts for the threatened Mojave Desert tortoise and support research that promo..."
     },
     {
       "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
-      "title": "Bangladesh restores 15% textile tax rate",
-      "description": "Bangladesh has restored a reduced 15% income tax rate for textile mills, down from the general 27.",
-      "url": "https://www.ecotextile.com/2026121868229/radar/bangladesh-restores-15-textile-tax-rate/",
-      "publishedAt": "2026-12-18T15:40:49",
-      "content": "Bangladesh has restored a reduced 15% income tax rate for textile mills, down from the general 27."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Kering chief blames Gucci staff",
-      "description": "Kering CEO Luca de Meo has blamed Gucci’s stalled turnaround partly on “depressed” employees at a blistering town hall.",
-      "url": "https://www.ecotextile.com/2026121868227/radar/kering-chief-blames-gucci-staff/",
-      "publishedAt": "2026-12-18T15:27:56",
-      "content": "Kering CEO Luca de Meo has blamed Gucci’s stalled turnaround partly on “depressed” employees at a blistering town hall."
+      "title": "H&M urges brands to price renewables",
+      "description": "H&M’s sustainability manager says sourcing renewable electricity must be built into supplier prices as the industry waits too long for \nThe post H&M urges brands to price renewables appeared first ...",
+      "url": "https://www.ecotextile.com/2026121868223/news/shows-events/hm-urges-brands-to-price-renewables/",
+      "publishedAt": "2026-12-18T13:11:32",
+      "content": "H&M’s sustainability manager says sourcing renewable electricity must be built into supplier prices as the industry waits too long for \nThe post H&M urges brands to price renewables appeared first ..."
     },
     {
       "source": {
@@ -199,6 +199,160 @@
       "url": "https://goodonyou.eco/sustainable-christmas-gifts/",
       "publishedAt": "2026-12-13T23:00:07",
       "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+      "description": "It was just after midnight and 5-year-old Havok was dying.",
+      "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+      "publishedAt": "2026-12-20T10:00:00",
+      "content": "It was just after midnight and 5-year-old Havok was dying."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T00:17:49",
+      "content": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "description": "Parts of the country were under drought status for a total of 148 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:17:14",
+      "content": "Parts of the country were under drought status for a total of 148 days."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Bangladesh mills upcycle cooling fans",
+      "description": "Retrofitting ceiling fans with brushless motors is cutting factory electricity use by more than half, with a 15-month payback period \nThe post Bangladesh mills upcycle cooling fans appeared first o...",
+      "url": "https://www.ecotextile.com/2026121868233/news/environment/bangladesh-mills-upcycle-cooling-fans/",
+      "publishedAt": "2026-12-18T15:52:21",
+      "content": "Retrofitting ceiling fans with brushless motors is cutting factory electricity use by more than half, with a 15-month payback period \nThe post Bangladesh mills upcycle cooling fans appeared first o..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Bangladesh restores 15% textile tax rate",
+      "description": "Bangladesh has restored a reduced 15% income tax rate for textile mills, down from the general 27.",
+      "url": "https://www.ecotextile.com/2026121868229/radar/bangladesh-restores-15-textile-tax-rate/",
+      "publishedAt": "2026-12-18T15:40:49",
+      "content": "Bangladesh has restored a reduced 15% income tax rate for textile mills, down from the general 27."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "PNC Bank Surpasses $2 Million in Community Impact Through PNC Championship",
+      "description": "PNC Bank announced that it will contribute $100,000 to the Arnold & Winnie Palmer Foundation and an additional $50,000 to the Coalition for the Homeless of Central Florida through the PNC Champions...",
+      "url": "https://csrwire.com/press-release/pnc-bank-surpasses-2-million-community-impact-through-pnc-championship/",
+      "publishedAt": "2026-12-18T15:30:00",
+      "content": "PNC Bank announced that it will contribute $100,000 to the Arnold & Winnie Palmer Foundation and an additional $50,000 to the Coalition for the Homeless of Central Florida through the PNC Champions..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Kering chief blames Gucci staff",
+      "description": "Kering CEO Luca de Meo has blamed Gucci’s stalled turnaround partly on “depressed” employees at a blistering town hall.",
+      "url": "https://www.ecotextile.com/2026121868227/radar/kering-chief-blames-gucci-staff/",
+      "publishedAt": "2026-12-18T15:27:56",
+      "content": "Kering CEO Luca de Meo has blamed Gucci’s stalled turnaround partly on “depressed” employees at a blistering town hall."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
+      "description": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based",
+      "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
+      "publishedAt": "2026-12-18T10:37:39",
+      "content": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based"
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
+      "description": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in",
+      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
+      "publishedAt": "2026-12-18T09:38:46",
+      "content": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in"
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Nike revenues fall 11% in second quarter",
+      "description": "Nike’s second-quarter revenues fell 11% to $11 billion, hit by declines in Greater China, North America and Europe.",
+      "url": "https://www.ecotextile.com/2026121868218/radar/nike-revenues-fall-11-in-second-quarter/",
+      "publishedAt": "2026-12-18T09:07:37",
+      "content": "Nike’s second-quarter revenues fell 11% to $11 billion, hit by declines in Greater China, North America and Europe."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Mary Kay Appoints Deanna Fell To Lead the Future of Global Supply Chain",
+      "description": "Mary Kay Inc., the iconic beauty company and direct selling leader announced today the appointment of Deanna Fell to Chief Supply Chain Officer.",
+      "url": "https://csrwire.com/press-release/mary-kay-appoints-deanna-fell-lead-future-global-supply-chain/",
+      "publishedAt": "2026-12-18T08:00:00",
+      "content": "Mary Kay Inc., the iconic beauty company and direct selling leader announced today the appointment of Deanna Fell to Chief Supply Chain Officer."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Bangladesh helpline review flags retaliation risk",
+      "description": "Primark-commissioned evaluation finds garment workers value the Amader Kotha Helpline but fear reprisals and under-report harassment LONDON — A Primark-commissioned \nThe post Bangladesh helpline re...",
+      "url": "https://www.ecotextile.com/2026121768215/news/social-compliance-and-csr/bangladesh-helpline-review-flags-retaliation-risk/",
+      "publishedAt": "2026-12-17T15:48:26",
+      "content": "Primark-commissioned evaluation finds garment workers value the Amader Kotha Helpline but fear reprisals and under-report harassment LONDON — A Primark-commissioned \nThe post Bangladesh helpline re..."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+      "description": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8",
+      "url": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/?utm_source=rss&utm_medium=rss&utm_campaign=modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood",
+      "publishedAt": "2026-12-17T14:26:16",
+      "content": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8"
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "EU names approved textile waste importers",
+      "description": "The European Commission has listed 15 non-OECD countries that can receive EU textile waste from 21st May 2027.",
+      "url": "https://www.ecotextile.com/2026121768209/radar/eu-names-approved-textile-waste-importers/",
+      "publishedAt": "2026-12-17T12:46:44",
+      "content": "The European Commission has listed 15 non-OECD countries that can receive EU textile waste from 21st May 2027."
     },
     {
       "source": {
@@ -301,83 +455,6 @@
     },
     {
       "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
-      "description": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based",
-      "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
-      "publishedAt": "2026-12-18T10:37:39",
-      "content": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based"
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
-      "description": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in",
-      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
-      "publishedAt": "2026-12-18T09:38:46",
-      "content": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in"
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Nike revenues fall 11% in second quarter",
-      "description": "Nike’s second-quarter revenues fell 11% to $11 billion, hit by declines in Greater China, North America and Europe.",
-      "url": "https://www.ecotextile.com/2026121868218/radar/nike-revenues-fall-11-in-second-quarter/",
-      "publishedAt": "2026-12-18T09:07:37",
-      "content": "Nike’s second-quarter revenues fell 11% to $11 billion, hit by declines in Greater China, North America and Europe."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Bangladesh helpline review flags retaliation risk",
-      "description": "Primark-commissioned evaluation finds garment workers value the Amader Kotha Helpline but fear reprisals and under-report harassment LONDON — A Primark-commissioned \nThe post Bangladesh helpline re...",
-      "url": "https://www.ecotextile.com/2026121768215/news/social-compliance-and-csr/bangladesh-helpline-review-flags-retaliation-risk/",
-      "publishedAt": "2026-12-17T15:48:26",
-      "content": "Primark-commissioned evaluation finds garment workers value the Amader Kotha Helpline but fear reprisals and under-report harassment LONDON — A Primark-commissioned \nThe post Bangladesh helpline re..."
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
-      "description": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8",
-      "url": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/?utm_source=rss&utm_medium=rss&utm_campaign=modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood",
-      "publishedAt": "2026-12-17T14:26:16",
-      "content": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8"
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "EU names approved textile waste importers",
-      "description": "The European Commission has listed 15 non-OECD countries that can receive EU textile waste from 21st May 2027.",
-      "url": "https://www.ecotextile.com/2026121768209/radar/eu-names-approved-textile-waste-importers/",
-      "publishedAt": "2026-12-17T12:46:44",
-      "content": "The European Commission has listed 15 non-OECD countries that can receive EU textile waste from 21st May 2027."
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
-      "description": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
-      "url": "https://www.esgtoday.com/fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project/?utm_source=rss&utm_medium=rss&utm_campaign=fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project",
-      "publishedAt": "2026-12-16T15:54:48",
-      "content": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment"
-    },
-    {
-      "source": {
         "name": "BBC"
       },
       "author": "BBC",
@@ -422,25 +499,47 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "CSRWire"
       },
-      "author": "Inside Climate News",
-      "title": "Closing the Book on a Tough Year for Rooftop Solar",
-      "description": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over.",
-      "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
-      "publishedAt": "2026-12-17T14:00:00",
-      "content": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over."
+      "author": "CSRWire",
+      "title": "Bacardi Shares Its Guide to Mindful Hosting",
+      "description": "As the holiday season gets into full swing, family-owned Bacardi Limited is sharing its practical guide to help hosts create welcoming, mindful gatherings where everyone has something to toast with.",
+      "url": "https://csrwire.com/press-release/bacardi-shares-its-guide-mindful-hosting/",
+      "publishedAt": "2026-12-17T09:05:00",
+      "content": "As the holiday season gets into full swing, family-owned Bacardi Limited is sharing its practical guide to help hosts create welcoming, mindful gatherings where everyone has something to toast with."
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "CSRWire"
       },
-      "author": "BBC",
-      "title": "2026 will be UK's hottest year on record",
-      "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T07:12:25",
-      "content": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
+      "author": "CSRWire",
+      "title": "How Chemours Supports the Communities It Calls Home",
+      "description": "At Chemours, we aim to be a trusted neighbor, making a positive impact in the communities where we live and operate.",
+      "url": "https://csrwire.com/press-release/how-chemours-supports-communities-it-calls-home/",
+      "publishedAt": "2026-12-17T08:00:00",
+      "content": "At Chemours, we aim to be a trusted neighbor, making a positive impact in the communities where we live and operate."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Direct Relief to Supply Medicines for UNHCR Refugee Health Programs",
+      "description": "The collaboration combines Direct Relief's ability to mobilize high-volume medical aid with UNHCR's global footprint and operational capacity to help ensure access to essential medicines and medica...",
+      "url": "https://csrwire.com/press-release/direct-relief-supply-medicines-unhcr-refugee-health-programs/",
+      "publishedAt": "2026-12-16T10:20:00",
+      "content": "The collaboration combines Direct Relief's ability to mobilize high-volume medical aid with UNHCR's global footprint and operational capacity to help ensure access to essential medicines and medica..."
+    },
+    {
+      "source": {
+        "name": "Triple Pundit"
+      },
+      "author": "Triple Pundit",
+      "title": "Nutritious Grocery Shopping On a Budget, Powered by Science",
+      "description": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U.",
+      "url": "https://triplepundit.com/2026/nutritious-grocery-shopping-budget/",
+      "publishedAt": "2026-12-15T17:41:02",
+      "content": "The science-backed Guiding Stars nutrition guidance program is available in more than 2,000 U."
     }
   ]
 }
