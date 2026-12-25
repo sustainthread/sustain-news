@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 47,
+  "totalResults": 38,
   "articles": [
     {
       "source": {
@@ -37,17 +37,6 @@
     },
     {
       "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Dutch Supreme Court Advisors Back Rejection of Mandatory Emissions Target for Shell",
-      "description": "The Dutch Advocates-General issued an advisory opinion to the Supreme Court of the Netherlands supporting",
-      "url": "https://www.esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell/?utm_source=rss&utm_medium=rss&utm_campaign=dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell",
-      "publishedAt": "2026-12-21T14:33:47",
-      "content": "The Dutch Advocates-General issued an advisory opinion to the Supreme Court of the Netherlands supporting"
-    },
-    {
-      "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
@@ -56,6 +45,17 @@
       "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
       "publishedAt": "2026-12-23T09:45:00",
       "content": "New Yorkers pay some of the highest electricity prices in the country."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Dutch Supreme Court Advisors Back Rejection of Mandatory Emissions Target for Shell",
+      "description": "The Dutch Advocates-General issued an advisory opinion to the Supreme Court of the Netherlands supporting",
+      "url": "https://www.esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell/?utm_source=rss&utm_medium=rss&utm_campaign=dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell",
+      "publishedAt": "2026-12-21T14:33:47",
+      "content": "The Dutch Advocates-General issued an advisory opinion to the Supreme Court of the Netherlands supporting"
     },
     {
       "source": {
@@ -81,17 +81,6 @@
     },
     {
       "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
-      "description": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "publishedAt": "2026-12-24T12:00:22",
-      "content": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -103,14 +92,25 @@
     },
     {
       "source": {
-        "name": "CSRWire"
+        "name": "The Guardian"
       },
-      "author": "CSRWire",
-      "title": "Cisco – Building the Infrastructure for a Digital Society: An Update on Our Sustainability Strategy",
-      "description": "As AI is transforming the world we live in, it is also compelling us to evolve our approach to sustainability.",
-      "url": "https://csrwire.com/press-release/cisco-building-infrastructure-digital-society-update-our-sustainability-strategy/",
-      "publishedAt": "2026-12-22T10:00:00",
-      "content": "As AI is transforming the world we live in, it is also compelling us to evolve our approach to sustainability."
+      "author": "The Guardian",
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "description": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "publishedAt": "2026-12-24T12:00:22",
+      "content": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "description": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen re...",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "publishedAt": "2026-12-25T12:00:53",
+      "content": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen re..."
     },
     {
       "source": {
@@ -147,14 +147,69 @@
     },
     {
       "source": {
-        "name": "CSRWire"
+        "name": "Inside Climate News"
       },
-      "author": "CSRWire",
-      "title": "EIF at 25: Entergy Texas Supports Environmentally Friendly Lighting at Girl Scout Camps",
-      "description": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund.",
-      "url": "https://csrwire.com/press-release/eif-25-entergy-texas-supports-environmentally-friendly-lighting-girl-scout-camps/",
-      "publishedAt": "2026-12-21T10:25:00",
-      "content": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund."
+      "author": "Inside Climate News",
+      "title": "Rare Earths Versus Reindeer",
+      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language.",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "publishedAt": "2026-12-25T10:00:00",
+      "content": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T09:14:22",
+      "content": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:14:26",
+      "content": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T21:34:42",
+      "content": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T20:54:43",
+      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T18:33:42",
+      "content": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
     },
     {
       "source": {
@@ -257,25 +312,14 @@
     },
     {
       "source": {
-        "name": "CSRWire"
+        "name": "Inside Climate News"
       },
-      "author": "CSRWire",
-      "title": "In This Together: Navigating Material Health Policy Changes and Market Trends",
-      "description": "Earlier this month, the U.S. Environmental Protection Agency (EPA) moved to narrow federal health and safety data reporting under the Toxic Substances Control Act",
-      "url": "https://csrwire.com/press-release/together-navigating-material-health-policy-changes-and-market-trends/",
-      "publishedAt": "2026-12-22T11:35:00",
-      "content": "Earlier this month, the U.S. Environmental Protection Agency (EPA) moved to narrow federal health and safety data reporting under the Toxic Substances Control Act"
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
-      "description": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T11:02:29",
-      "content": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday."
+      "author": "Inside Climate News",
+      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+      "description": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala.",
+      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+      "publishedAt": "2026-12-23T09:55:00",
+      "content": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala."
     },
     {
       "source": {
@@ -323,58 +367,14 @@
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "Good On You"
       },
-      "author": "BBC",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T02:24:17",
-      "content": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Severe weather threatens busy US holiday travel",
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T12:54:11",
-      "content": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Entergy New Orleans’ Operation Secret Santa Brings Holiday Cheer and Financial Relief to Customers",
-      "description": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative.",
-      "url": "https://csrwire.com/press-release/entergy-new-orleans-operation-secret-santa-brings-holiday-cheer-and-financial-relief-customers/",
-      "publishedAt": "2026-12-23T10:30:00",
-      "content": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-      "description": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala.",
-      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-      "publishedAt": "2026-12-23T09:55:00",
-      "content": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Boehringer Cares Foundation and Partners Provide Free Veterinary Care to Puerto Rico Community",
-      "description": "The Boehringer Ingelheim Cares Foundation (Boehringer Cares), in partnership with Greater Good Charities, Veterinarians for Puerto Rico and Boehringer Ingelheim, hosted a free dog vaccination clini...",
-      "url": "https://csrwire.com/press-release/boehringer-cares-foundation-and-partners-provide-free-veterinary-care-puerto-rico-community/",
-      "publishedAt": "2026-12-22T14:00:00",
-      "content": "The Boehringer Ingelheim Cares Foundation (Boehringer Cares), in partnership with Greater Good Charities, Veterinarians for Puerto Rico and Boehringer Ingelheim, hosted a free dog vaccination clini..."
+      "author": "Good On You",
+      "title": "The best and worst rated fashion brands of 2026",
+      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
+      "url": "https://goodonyou.eco/the-best-and-worst-rated-fashion-brands-2026/",
+      "publishedAt": "2026-12-23T01:05:35",
+      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
     },
     {
       "source": {
@@ -400,17 +400,6 @@
     },
     {
       "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Give Your Future Self the Gift of AI Skills This Holiday Season",
-      "description": "Investing in your workplace skills might not be at the top of your to-do list this holiday season.",
-      "url": "https://csrwire.com/press-release/give-your-future-self-gift-ai-skills-holiday-season/",
-      "publishedAt": "2026-12-22T08:05:00",
-      "content": "Investing in your workplace skills might not be at the top of your to-do list this holiday season."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -430,94 +419,6 @@
       "url": "https://www.esgtoday.com/amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra",
       "publishedAt": "2026-12-21T16:22:12",
       "content": "Amazon, nuclear technology company X-Energy and U.S. power company Vistra announced a new agreement aimed"
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T10:18:51",
-      "content": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T09:18:38",
-      "content": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T06:00:05",
-      "content": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T01:19:18",
-      "content": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "source": {
-        "name": "Good On You"
-      },
-      "author": "Good On You",
-      "title": "The best and worst rated fashion brands of 2026",
-      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
-      "url": "https://goodonyou.eco/the-best-and-worst-rated-fashion-brands-2026/",
-      "publishedAt": "2026-12-23T01:05:35",
-      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Caught, Sold, Caged, Shipped: How Exotic Animals End Up in the US",
-      "description": "Captive: Twelfth in a series about the wildlife trade.",
-      "url": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana/",
-      "publishedAt": "2026-12-22T10:00:00",
-      "content": "Captive: Twelfth in a series about the wildlife trade."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Unlocking Local Capacity To Improve Kidney Care in Japan",
-      "description": "Even within the most reliable healthcare system, access to necessary specialist care for chronic kidney disease can be a challenge, especially in rural communities.",
-      "url": "https://csrwire.com/press-release/unlocking-local-capacity-improve-kidney-care-japan/",
-      "publishedAt": "2026-12-21T09:15:00",
-      "content": "Even within the most reliable healthcare system, access to necessary specialist care for chronic kidney disease can be a challenge, especially in rural communities."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "PNC Bank Surpasses $2 Million in Community Impact Through PNC Championship",
-      "description": "PNC Bank announced that it will contribute $100,000 to the Arnold & Winnie Palmer Foundation and an additional $50,000 to the Coalition for the Homeless of Central Florida through the PNC Champions...",
-      "url": "https://csrwire.com/press-release/pnc-bank-surpasses-2-million-community-impact-through-pnc-championship/",
-      "publishedAt": "2026-12-18T15:30:00",
-      "content": "PNC Bank announced that it will contribute $100,000 to the Arnold & Winnie Palmer Foundation and an additional $50,000 to the Coalition for the Homeless of Central Florida through the PNC Champions..."
     }
   ]
 }
