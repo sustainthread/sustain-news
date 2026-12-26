@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 38,
+  "totalResults": 37,
   "articles": [
     {
       "source": {
@@ -37,17 +37,6 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Making New York City’s Clean Energy Transition Affordable for All",
-      "description": "New Yorkers pay some of the highest electricity prices in the country.",
-      "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
-      "publishedAt": "2026-12-23T09:45:00",
-      "content": "New Yorkers pay some of the highest electricity prices in the country."
-    },
-    {
-      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -70,6 +59,28 @@
     },
     {
       "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "description": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extr...",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "publishedAt": "2026-12-26T11:00:21",
+      "content": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extr..."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+      "description": "Virginia Gov.",
+      "url": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
+      "publishedAt": "2026-12-26T09:55:00",
+      "content": "Virginia Gov."
+    },
+    {
+      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -89,28 +100,6 @@
       "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
       "publishedAt": "2026-12-23T10:50:27",
       "content": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel"
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "description": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "publishedAt": "2026-12-24T12:00:22",
-      "content": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-      "description": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen re...",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-      "publishedAt": "2026-12-25T12:00:53",
-      "content": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treatIn a tiny office west of downtown Columbus, three researchers are watching a screen re..."
     },
     {
       "source": {
@@ -147,69 +136,58 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "The Guardian"
       },
-      "author": "Inside Climate News",
-      "title": "Rare Earths Versus Reindeer",
-      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language.",
-      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-      "publishedAt": "2026-12-25T10:00:00",
-      "content": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
+      "author": "The Guardian",
+      "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
+      "description": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourismAt dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa...",
+      "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+      "publishedAt": "2026-12-26T10:00:20",
+      "content": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourismAt dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "description": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to th...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "publishedAt": "2026-12-26T06:00:15",
+      "content": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to th..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+      "description": "The endemic Mesola deer was reduced to just 300 individuals.",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+      "publishedAt": "2026-12-26T06:00:14",
+      "content": "The endemic Mesola deer was reduced to just 300 individuals."
     },
     {
       "source": {
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T09:14:22",
-      "content": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T21:15:05",
+      "content": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "The Guardian"
       },
-      "author": "BBC",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:14:26",
-      "content": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T21:34:42",
-      "content": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:54:43",
-      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T18:33:42",
-      "content": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
+      "author": "The Guardian",
+      "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+      "description": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho...",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+      "publishedAt": "2026-12-24T14:00:26",
+      "content": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho..."
     },
     {
       "source": {
@@ -279,17 +257,6 @@
     },
     {
       "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
-      "description": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chiefThe UN environment chief has called for urgent action to curb the production of chemicals that ...",
-      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
-      "publishedAt": "2026-12-24T08:00:55",
-      "content": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chiefThe UN environment chief has called for urgent action to curb the production of chemicals that ..."
-    },
-    {
-      "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
@@ -315,22 +282,66 @@
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-      "description": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala.",
-      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-      "publishedAt": "2026-12-23T09:55:00",
-      "content": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala."
+      "title": "Rare Earths Versus Reindeer",
+      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language.",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "publishedAt": "2026-12-25T10:00:00",
+      "content": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "BBC"
       },
-      "author": "The Guardian",
-      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-      "description": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 treesA wooded ravine in Exmoor national park could become a tempe...",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-      "publishedAt": "2026-12-24T11:00:04",
-      "content": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 treesA wooded ravine in Exmoor national park could become a tempe..."
+      "author": "BBC",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T09:14:22",
+      "content": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:14:26",
+      "content": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T21:34:42",
+      "content": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T20:54:43",
+      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T18:33:42",
+      "content": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
     },
     {
       "source": {
@@ -345,36 +356,14 @@
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "Inside Climate News"
       },
-      "author": "The Guardian",
-      "title": "How curious Y-shaped dolosse protect coastlines around the world",
-      "description": "Invented in South Africa the 1960s, the blocks pile together and interlock, protecting coastal areas better than traditional sea wallsA jumble of giant Y-shaped concrete blocks looks more like an a...",
-      "url": "https://www.theguardian.com/news/2026/dec/24/how-curious-y-shaped-dolosse-protect-coastlines-around-the-world",
-      "publishedAt": "2026-12-24T06:00:56",
-      "content": "Invented in South Africa the 1960s, the blocks pile together and interlock, protecting coastal areas better than traditional sea wallsA jumble of giant Y-shaped concrete blocks looks more like an a..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Country diary: A new addition to the sounds of winter – my own Christmas carol | Charlie Elder",
-      "description": "Barnstaple, Devon: Our county has a rich history of carols and folk music, and with my addition, I hope to evoke the soundscape of the seasonEach voice, like a thread, wove with the next – a blanke...",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/country-diary-a-new-addition-to-the-sounds-of-winter-my-own-christmas-carol",
-      "publishedAt": "2026-12-24T05:30:52",
-      "content": "Barnstaple, Devon: Our county has a rich history of carols and folk music, and with my addition, I hope to evoke the soundscape of the seasonEach voice, like a thread, wove with the next – a blanke..."
-    },
-    {
-      "source": {
-        "name": "Good On You"
-      },
-      "author": "Good On You",
-      "title": "The best and worst rated fashion brands of 2026",
-      "description": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system.",
-      "url": "https://goodonyou.eco/the-best-and-worst-rated-fashion-brands-2026/",
-      "publishedAt": "2026-12-23T01:05:35",
-      "content": "Our editors curate highly rated brands that are first assessed by our rigorous ratings system."
+      "author": "Inside Climate News",
+      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+      "description": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala.",
+      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+      "publishedAt": "2026-12-23T09:55:00",
+      "content": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala."
     },
     {
       "source": {
