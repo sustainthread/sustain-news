@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 37,
+  "totalResults": 44,
   "articles": [
     {
       "source": {
@@ -12,6 +12,17 @@
       "url": "https://goodonyou.eco/good-offers-wrap/",
       "publishedAt": "2026-12-22T21:00:45",
       "content": "Feature image: Jyoti – Fair Works."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "What happened in Türkiye? Picking through the wreckage of Cop31",
+      "description": "The fallout from a fractious summit and the fight over climate action• Don’t get Down to Earth delivered to your inbox? Sign up hereBy the time the gavel finally came down on Cop31 at 7.33pm on Sun...",
+      "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+      "publishedAt": "2026-12-27T07:00:43",
+      "content": "The fallout from a fractious summit and the fight over climate action• Don’t get Down to Earth delivered to your inbox? Sign up hereBy the time the gavel finally came down on Cop31 at 7.33pm on Sun..."
     },
     {
       "source": {
@@ -59,6 +70,17 @@
     },
     {
       "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+      "description": "Read this article in Chinese 阅读本文中文版.",
+      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "publishedAt": "2026-12-27T09:55:00",
+      "content": "Read this article in Chinese 阅读本文中文版."
+    },
+    {
+      "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
@@ -103,14 +125,25 @@
     },
     {
       "source": {
-        "name": "Ecotextile"
+        "name": "CSRWire"
       },
-      "author": "Ecotextile",
-      "title": "EPA overhauls US chemical risk reviews",
-      "description": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E...",
-      "url": "https://www.ecotextile.com/2026122468334/radar/epa-overhauls-us-chemical-risk-reviews/",
-      "publishedAt": "2026-12-24T08:41:41",
-      "content": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E..."
+      "author": "CSRWire",
+      "title": "Cisco – Building the Infrastructure for a Digital Society: An Update on Our Sustainability Strategy",
+      "description": "As AI is transforming the world we live in, it is also compelling us to evolve our approach to sustainability.",
+      "url": "https://csrwire.com/press-release/cisco-building-infrastructure-digital-society-update-our-sustainability-strategy/",
+      "publishedAt": "2026-12-22T10:00:00",
+      "content": "As AI is transforming the world we live in, it is also compelling us to evolve our approach to sustainability."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "EIF at 25: Entergy Texas Supports Environmentally Friendly Lighting at Girl Scout Camps",
+      "description": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund.",
+      "url": "https://csrwire.com/press-release/eif-25-entergy-texas-supports-environmentally-friendly-lighting-girl-scout-camps/",
+      "publishedAt": "2026-12-21T10:25:00",
+      "content": "Entergy is celebrating the 25th anniversary of its Environmental Initiatives Fund."
     },
     {
       "source": {
@@ -139,6 +172,83 @@
         "name": "The Guardian"
       },
       "author": "The Guardian",
+      "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
+      "description": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birdsIt is a romantic symbol of true love – and a bird i...",
+      "url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+      "publishedAt": "2026-12-27T10:00:48",
+      "content": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birdsIt is a romantic symbol of true love – and a bird i..."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+      "description": "MISSOULA, Mont.",
+      "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+      "publishedAt": "2026-12-27T10:00:00",
+      "content": "MISSOULA, Mont."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "中国大幅扩产全球最强效温室气体",
+      "description": "Read this article in English.",
+      "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+      "publishedAt": "2026-12-27T09:50:00",
+      "content": "Read this article in English."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Can putting away digital screens make for a happier life?",
+      "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T06:38:24",
+      "content": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "US storm continues to disrupt holiday travel",
+      "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T15:12:08",
+      "content": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "EPA overhauls US chemical risk reviews",
+      "description": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E...",
+      "url": "https://www.ecotextile.com/2026122468334/radar/epa-overhauls-us-chemical-risk-reviews/",
+      "publishedAt": "2026-12-24T08:41:41",
+      "content": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E..."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "In This Together: Navigating Material Health Policy Changes and Market Trends",
+      "description": "Earlier this month, the U.S. Environmental Protection Agency (EPA) moved to narrow federal health and safety data reporting under the Toxic Substances Control Act",
+      "url": "https://csrwire.com/press-release/together-navigating-material-health-policy-changes-and-market-trends/",
+      "publishedAt": "2026-12-22T11:35:00",
+      "content": "Earlier this month, the U.S. Environmental Protection Agency (EPA) moved to narrow federal health and safety data reporting under the Toxic Substances Control Act"
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
       "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
       "description": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourismAt dawn in the Satpura tiger reserve in Madhya Pradesh, tourists cross the Denwa...",
       "url": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
@@ -158,36 +268,58 @@
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "Inside Climate News"
       },
-      "author": "The Guardian",
-      "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
-      "description": "The endemic Mesola deer was reduced to just 300 individuals.",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
-      "publishedAt": "2026-12-26T06:00:14",
-      "content": "The endemic Mesola deer was reduced to just 300 individuals."
+      "author": "Inside Climate News",
+      "title": "Rare Earths Versus Reindeer",
+      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language.",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "publishedAt": "2026-12-25T10:00:00",
+      "content": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
     },
     {
       "source": {
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T21:15:05",
-      "content": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T09:14:22",
+      "content": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
     },
     {
       "source": {
-        "name": "The Guardian"
+        "name": "BBC"
       },
-      "author": "The Guardian",
-      "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-      "description": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho...",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-      "publishedAt": "2026-12-24T14:00:26",
-      "content": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho..."
+      "author": "BBC",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T23:14:26",
+      "content": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T21:34:42",
+      "content": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T20:54:43",
+      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
     },
     {
       "source": {
@@ -257,17 +389,6 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-      "description": "This story is a partnership between Inside Climate News and the Billings Gazette.",
-      "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-      "publishedAt": "2026-12-23T19:00:00",
-      "content": "This story is a partnership between Inside Climate News and the Billings Gazette."
-    },
-    {
-      "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
@@ -279,91 +400,25 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "CSRWire"
       },
-      "author": "Inside Climate News",
-      "title": "Rare Earths Versus Reindeer",
-      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language.",
-      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-      "publishedAt": "2026-12-25T10:00:00",
-      "content": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
+      "author": "CSRWire",
+      "title": "Entergy New Orleans’ Operation Secret Santa Brings Holiday Cheer and Financial Relief to Customers",
+      "description": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative.",
+      "url": "https://csrwire.com/press-release/entergy-new-orleans-operation-secret-santa-brings-holiday-cheer-and-financial-relief-customers/",
+      "publishedAt": "2026-12-23T10:30:00",
+      "content": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative."
     },
     {
       "source": {
-        "name": "BBC"
+        "name": "CSRWire"
       },
-      "author": "BBC",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T09:14:22",
-      "content": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T23:14:26",
-      "content": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T21:34:42",
-      "content": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:54:43",
-      "content": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T18:33:42",
-      "content": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
-      "description": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled o...",
-      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
-      "publishedAt": "2026-12-24T10:00:00",
-      "content": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled o..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-      "description": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala.",
-      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-      "publishedAt": "2026-12-23T09:55:00",
-      "content": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala."
+      "author": "CSRWire",
+      "title": "Boehringer Cares Foundation and Partners Provide Free Veterinary Care to Puerto Rico Community",
+      "description": "The Boehringer Ingelheim Cares Foundation (Boehringer Cares), in partnership with Greater Good Charities, Veterinarians for Puerto Rico and Boehringer Ingelheim, hosted a free dog vaccination clini...",
+      "url": "https://csrwire.com/press-release/boehringer-cares-foundation-and-partners-provide-free-veterinary-care-puerto-rico-community/",
+      "publishedAt": "2026-12-22T14:00:00",
+      "content": "The Boehringer Ingelheim Cares Foundation (Boehringer Cares), in partnership with Greater Good Charities, Veterinarians for Puerto Rico and Boehringer Ingelheim, hosted a free dog vaccination clini..."
     },
     {
       "source": {
@@ -389,6 +444,17 @@
     },
     {
       "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Give Your Future Self the Gift of AI Skills This Holiday Season",
+      "description": "Investing in your workplace skills might not be at the top of your to-do list this holiday season.",
+      "url": "https://csrwire.com/press-release/give-your-future-self-gift-ai-skills-holiday-season/",
+      "publishedAt": "2026-12-22T08:05:00",
+      "content": "Investing in your workplace skills might not be at the top of your to-do list this holiday season."
+    },
+    {
+      "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
@@ -408,6 +474,17 @@
       "url": "https://www.esgtoday.com/amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra",
       "publishedAt": "2026-12-21T16:22:12",
       "content": "Amazon, nuclear technology company X-Energy and U.S. power company Vistra announced a new agreement aimed"
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Unlocking Local Capacity To Improve Kidney Care in Japan",
+      "description": "Even within the most reliable healthcare system, access to necessary specialist care for chronic kidney disease can be a challenge, especially in rural communities.",
+      "url": "https://csrwire.com/press-release/unlocking-local-capacity-improve-kidney-care-japan/",
+      "publishedAt": "2026-12-21T09:15:00",
+      "content": "Even within the most reliable healthcare system, access to necessary specialist care for chronic kidney disease can be a challenge, especially in rural communities."
     }
   ]
 }
