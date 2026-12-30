@@ -4,25 +4,25 @@
   "articles": [
     {
       "source": {
-        "name": "Good On You"
+        "name": "Inside Climate News"
       },
-      "author": "Good On You",
-      "title": "More sustainable fashion brand offers this December 2026",
-      "description": "Feature image: Jyoti – Fair Works.",
-      "url": "https://goodonyou.eco/good-offers-wrap/",
-      "publishedAt": "2026-12-22T21:00:45",
-      "content": "Feature image: Jyoti – Fair Works."
+      "author": "Inside Climate News",
+      "title": "The Environmental Consequences of Desalination in Corpus Christi",
+      "description": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and ...",
+      "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+      "publishedAt": "2026-12-30T10:30:00",
+      "content": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and ..."
     },
     {
       "source": {
-        "name": "ESG Today"
+        "name": "New York Times"
       },
-      "author": "ESG Today",
-      "title": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
-      "description": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million)",
-      "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss&utm_medium=rss&utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
-      "publishedAt": "2026-12-22T14:16:30",
-      "content": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million)"
+      "author": "New York Times",
+      "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+      "description": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.",
+      "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+      "publishedAt": "2026-12-29T19:06:43",
+      "content": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days."
     },
     {
       "source": {
@@ -32,7 +32,7 @@
       "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
       "description": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
       "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "publishedAt": "2026-12-29T13:35:22",
+      "publishedAt": "2026-12-29T13:35:23",
       "content": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback."
     },
     {
@@ -59,58 +59,69 @@
     },
     {
       "source": {
-        "name": "New York Times"
+        "name": "Ecotextile"
       },
-      "author": "New York Times",
-      "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-      "description": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.",
-      "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-      "publishedAt": "2026-12-27T19:15:05",
-      "content": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days."
+      "author": "Ecotextile",
+      "title": "Barriers still hold back textile dye-free colour",
+      "description": "Chinese researchers say structural colour could offer textiles an alternative to dyeing, but major hurdles remain to scale-up WUHAN – \nThe post Barriers still hold back textile dye-free colour appe...",
+      "url": "https://www.ecotextile.com/2026123068367/news/materials-production-news/barriers-still-hold-back-textile-dye-free-colour/",
+      "publishedAt": "2026-12-30T10:56:19",
+      "content": "Chinese researchers say structural colour could offer textiles an alternative to dyeing, but major hurdles remain to scale-up WUHAN – \nThe post Barriers still hold back textile dye-free colour appe..."
     },
     {
       "source": {
-        "name": "Inside Climate News"
+        "name": "Ecotextile"
       },
-      "author": "Inside Climate News",
-      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
-      "description": "Read this article in Chinese 阅读本文中文版.",
-      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
-      "publishedAt": "2026-12-27T09:55:00",
-      "content": "Read this article in Chinese 阅读本文中文版."
+      "author": "Ecotextile",
+      "title": "Shenzhou deepens Vietnam textile investment",
+      "description": "Chinese textile giant Shenzhou Group plans to invest in a technical development centre in Ho Chi Minh City, in a \nThe post Shenzhou deepens Vietnam textile investment appeared first on Ecotextile N...",
+      "url": "https://www.ecotextile.com/2026123068365/radar/shenzhou-deepens-vietnam-textile-investment/",
+      "publishedAt": "2026-12-30T09:59:59",
+      "content": "Chinese textile giant Shenzhou Group plans to invest in a technical development centre in Ho Chi Minh City, in a \nThe post Shenzhou deepens Vietnam textile investment appeared first on Ecotextile N..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "AI to screen discarded textiles for contaminants",
+      "description": "Spanish consortium develops optical and AI tools to detect potentially hazardous substances in post-consumer textiles  SANTIAGO DE COMPOSTELA – A \nThe post AI to screen discarded textiles for conta...",
+      "url": "https://www.ecotextile.com/2026123068362/news/materials-production-news/ai-to-screen-discarded-textiles-for-contaminants/",
+      "publishedAt": "2026-12-30T09:49:53",
+      "content": "Spanish consortium develops optical and AI tools to detect potentially hazardous substances in post-consumer textiles  SANTIAGO DE COMPOSTELA – A \nThe post AI to screen discarded textiles for conta..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Late winter weather hits Japanese fashion firm",
+      "description": "Japanese clothing company Sanyo Shokai has cut its annual operating profit forecast by two-thirds after unseasonal weather badly delayed autumn \nThe post Late winter weather hits Japanese fashion f...",
+      "url": "https://www.ecotextile.com/2026123068360/radar/late-winter-weather-hits-japanese-fashion-firm/",
+      "publishedAt": "2026-12-30T09:32:55",
+      "content": "Japanese clothing company Sanyo Shokai has cut its annual operating profit forecast by two-thirds after unseasonal weather badly delayed autumn \nThe post Late winter weather hits Japanese fashion f..."
+    },
+    {
+      "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "Rieter to cut German jobs as losses mount",
+      "description": "Swiss textile machinery maker Rieter plans to cut about 100 jobs at its Heinsberg plant in western Germany as it \nThe post Rieter to cut German jobs as losses mount appeared first on Ecotextile News.",
+      "url": "https://www.ecotextile.com/2026123068358/radar/rieter-to-cut-german-jobs-as-losses-mount/",
+      "publishedAt": "2026-12-30T09:23:37",
+      "content": "Swiss textile machinery maker Rieter plans to cut about 100 jobs at its Heinsberg plant in western Germany as it \nThe post Rieter to cut German jobs as losses mount appeared first on Ecotextile News."
     },
     {
       "source": {
         "name": "ESG Today"
       },
       "author": "ESG Today",
-      "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
-      "description": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate",
-      "url": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
-      "publishedAt": "2026-12-23T12:55:25",
-      "content": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate"
-    },
-    {
-      "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
-      "description": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel",
-      "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
-      "publishedAt": "2026-12-23T10:50:27",
-      "content": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel"
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
-      "description": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in ‘freshening up’It is a form of death that exacts a far greater toll in re...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
-      "publishedAt": "2026-12-29T13:06:39",
-      "content": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in ‘freshening up’It is a form of death that exacts a far greater toll in re..."
+      "title": "California Conditionally Approves Producer Responsibility Plan for Packaging Waste",
+      "description": "California’s Department of Resources Recycling and Recovery (CalRecycle) announced that it has conditionally approved a new",
+      "url": "https://www.esgtoday.com/california-conditionally-approves-producer-responsibility-plan-for-packaging-waste/?utm_source=rss&utm_medium=rss&utm_campaign=california-conditionally-approves-producer-responsibility-plan-for-packaging-waste",
+      "publishedAt": "2026-12-29T14:43:35",
+      "content": "California’s Department of Resources Recycling and Recovery (CalRecycle) announced that it has conditionally approved a new"
     },
     {
       "source": {
@@ -122,6 +133,127 @@
       "url": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
       "publishedAt": "2026-12-28T06:01:36",
       "content": "Caught between volatile marine catches, soaring retail fish prices, and intensifying climate stress, the sector found itself simultaneously navigating strict sustainability crackdowns at its harbou..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T12:01:59",
+      "content": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+      "description": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt...",
+      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+      "publishedAt": "2026-12-30T09:55:00",
+      "content": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "'The space mission that's kept me awake at night'",
+      "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T06:05:25",
+      "content": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T18:15:14",
+      "content": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+      "description": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion.",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+      "publishedAt": "2026-12-29T16:00:04",
+      "content": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Five Women-Led Organizations. One Extraordinary Ripple Effect.",
+      "description": "What does empowerment look like?\n\nSometimes, it wears ballet slippers.",
+      "url": "https://csrwire.com/press-release/five-women-led-organizations-one-extraordinary-ripple-effect/",
+      "publishedAt": "2026-12-29T09:15:00",
+      "content": "What does empowerment look like?\n\nSometimes, it wears ballet slippers."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "How To Set Up AI Workflows for Your Small Business",
+      "description": "When I catch myself asking AI to run the same steps for a project over and over, that’s when I start thinking this could be turned into a workflow.",
+      "url": "https://csrwire.com/press-release/how-set-ai-workflows-your-small-business/",
+      "publishedAt": "2026-12-29T09:05:00",
+      "content": "When I catch myself asking AI to run the same steps for a project over and over, that’s when I start thinking this could be turned into a workflow."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Meet the PepsiCo Associates Powering Social Impact in 2026",
+      "description": "Social impact at PepsiCo starts with people. They’re employees who live and work in the communities they serve, who listen first, get close to what their neighbors need and work side by side to help.",
+      "url": "https://csrwire.com/press-release/meet-pepsico-associates-powering-social-impact-2026/",
+      "publishedAt": "2026-12-29T09:05:00",
+      "content": "Social impact at PepsiCo starts with people. They’re employees who live and work in the communities they serve, who listen first, get close to what their neighbors need and work side by side to help."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
+      "description": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi...",
+      "url": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
+      "publishedAt": "2026-12-28T10:15:00",
+      "content": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi..."
+    },
+    {
+      "source": {
+        "name": "CSRWire"
+      },
+      "author": "CSRWire",
+      "title": "Being the Bridge: Celebrating Cisco's Community Impact Champions",
+      "description": "Each December, a stack of letters filled with Christmas wishes makes its way to Cisco’s office in Kraków, Poland.",
+      "url": "https://csrwire.com/press-release/being-bridge-celebrating-ciscos-community-impact-champions/",
+      "publishedAt": "2026-12-28T10:00:00",
+      "content": "Each December, a stack of letters filled with Christmas wishes makes its way to Cisco’s office in Kraków, Poland."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+      "description": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d...",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "publishedAt": "2026-12-28T09:56:40",
+      "content": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d..."
     },
     {
       "source": {
@@ -183,50 +315,6 @@
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
-      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
-      "description": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi...",
-      "url": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
-      "publishedAt": "2026-12-28T10:15:00",
-      "content": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi..."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Being the Bridge: Celebrating Cisco's Community Impact Champions",
-      "description": "Each December, a stack of letters filled with Christmas wishes makes its way to Cisco’s office in Kraków, Poland.",
-      "url": "https://csrwire.com/press-release/being-bridge-celebrating-ciscos-community-impact-champions/",
-      "publishedAt": "2026-12-28T10:00:00",
-      "content": "Each December, a stack of letters filled with Christmas wishes makes its way to Cisco’s office in Kraków, Poland."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "description": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d...",
-      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "publishedAt": "2026-12-28T09:56:40",
-      "content": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d..."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "EPA overhauls US chemical risk reviews",
-      "description": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E...",
-      "url": "https://www.ecotextile.com/2026122468334/radar/epa-overhauls-us-chemical-risk-reviews/",
-      "publishedAt": "2026-12-24T08:41:41",
-      "content": "The US Environmental Protection Agency (EPA) has changed how it assesses chemicals already on the market, including some used in \nThe post EPA overhauls US chemical risk reviews appeared first on E..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
       "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
       "description": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $7,500. Nearly five years later, county official...",
       "url": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
@@ -265,61 +353,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T13:34:38",
       "content": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
-      "description": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birdsIt is a romantic symbol of true love – and a bird i...",
-      "url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
-      "publishedAt": "2026-12-27T10:00:48",
-      "content": "Citizen scientists use satellite tags, leg rings and acoustic monitoring to discover surprising facts about feeding habits of the endangered birdsIt is a romantic symbol of true love – and a bird i..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
-      "description": "MISSOULA, Mont.",
-      "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
-      "publishedAt": "2026-12-27T10:00:00",
-      "content": "MISSOULA, Mont."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "中国大幅扩产全球最强效温室气体",
-      "description": "Read this article in English.",
-      "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
-      "publishedAt": "2026-12-27T09:50:00",
-      "content": "Read this article in English."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Can putting away digital screens make for a happier life?",
-      "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T06:38:24",
-      "content": "Many UK adults spend more than four hours online a day - should we do something else with that time?"
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "US storm continues to disrupt holiday travel",
-      "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:12:08",
-      "content": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
     },
     {
       "source": {
@@ -375,39 +408,6 @@
       "url": "https://www.ecotextile.com/2026122468342/news/social-compliance-and-csr/textiles-added-to-us-forced-labour-list/",
       "publishedAt": "2026-12-24T09:27:40",
       "content": "Department of Labor adds 64 goods-by-country pairings, with garments, home textiles and cottonseed products among new textile-linked entries WASHINGTON DC \nThe post Textiles added to US forced labo..."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Spinnova postpones planned US stock listing",
-      "description": "Finnish textile fibre developer Spinnova has postponed its planned US initial public offering (IPO) and Nasdaq listing, citing market conditions.",
-      "url": "https://www.ecotextile.com/2026122468336/radar/spinnova-postpones-planned-us-stock-listing/",
-      "publishedAt": "2026-12-24T08:50:33",
-      "content": "Finnish textile fibre developer Spinnova has postponed its planned US initial public offering (IPO) and Nasdaq listing, citing market conditions."
-    },
-    {
-      "source": {
-        "name": "Ecotextile"
-      },
-      "author": "Ecotextile",
-      "title": "Vietnam targets $50bn garment exports",
-      "description": "Vietnam’s textile and garment industry is targeting exports of $50-51 billion in 2027, up 4-6%, according to the Vietnam Textile \nThe post Vietnam targets $50bn garment exports appeared first on Ec...",
-      "url": "https://www.ecotextile.com/2026122368331/radar/vietnam-targets-50bn-garment-exports/",
-      "publishedAt": "2026-12-23T14:35:33",
-      "content": "Vietnam’s textile and garment industry is targeting exports of $50-51 billion in 2027, up 4-6%, according to the Vietnam Textile \nThe post Vietnam targets $50bn garment exports appeared first on Ec..."
-    },
-    {
-      "source": {
-        "name": "CSRWire"
-      },
-      "author": "CSRWire",
-      "title": "Entergy New Orleans’ Operation Secret Santa Brings Holiday Cheer and Financial Relief to Customers",
-      "description": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative.",
-      "url": "https://csrwire.com/press-release/entergy-new-orleans-operation-secret-santa-brings-holiday-cheer-and-financial-relief-customers/",
-      "publishedAt": "2026-12-23T10:30:00",
-      "content": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative."
     }
   ]
 }
