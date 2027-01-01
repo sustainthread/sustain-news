@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "totalResults": 34,
+  "totalResults": 37,
   "articles": [
     {
       "source": {
@@ -15,6 +15,28 @@
     },
     {
       "source": {
+        "name": "Ecotextile"
+      },
+      "author": "Ecotextile",
+      "title": "France tightens rules on used clothing exports",
+      "description": "France will tighten checks on used clothing exports and raise textile recycling targets, while its ultra-fast fashion advertising ban faces \nThe post France tightens rules on used clothing exports ...",
+      "url": "https://www.ecotextile.com/2026123168382/news/legislation/france-tightens-rules-on-used-clothing-exports/",
+      "publishedAt": "2026-12-31T16:12:59",
+      "content": "France will tighten checks on used clothing exports and raise textile recycling targets, while its ultra-fast fashion advertising ban faces \nThe post France tightens rules on used clothing exports ..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "description": "Humanity could turn things around and temperatures could start falling by 2050.",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "publishedAt": "2027-01-01T07:00:13",
+      "content": "Humanity could turn things around and temperatures could start falling by 2050."
+    },
+    {
+      "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
@@ -23,6 +45,17 @@
       "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
       "publishedAt": "2026-12-31T10:00:00",
       "content": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. B..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+      "description": "With Cop31 stalled, legal action is proving more effective in holding polluters to accountThe Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels....",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+      "publishedAt": "2026-12-31T13:30:45",
+      "content": "With Cop31 stalled, legal action is proving more effective in holding polluters to accountThe Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels...."
     },
     {
       "source": {
@@ -48,6 +81,28 @@
     },
     {
       "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe",
+      "description": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331",
+      "url": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe",
+      "publishedAt": "2026-12-28T13:22:55",
+      "content": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331"
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "publishedAt": "2027-01-01T08:00:13",
+      "content": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im..."
+    },
+    {
+      "source": {
         "name": "New York Times"
       },
       "author": "New York Times",
@@ -59,14 +114,124 @@
     },
     {
       "source": {
-        "name": "ESG Today"
+        "name": "BBC"
       },
-      "author": "ESG Today",
-      "title": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe",
-      "description": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331",
-      "url": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe",
-      "publishedAt": "2026-12-28T13:22:55",
-      "content": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331"
+      "author": "BBC",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T13:10:09",
+      "content": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "description": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:53:42",
+      "content": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Meteor shower to light up sky",
+      "description": "Meteor shower lights up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T06:39:03",
+      "content": "Meteor shower lights up sky"
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "description": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular...",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "publishedAt": "2027-01-01T06:00:13",
+      "content": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Why stoats turn white in winter",
+      "description": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre...",
+      "url": "https://www.theguardian.com/news/2027/jan/01/why-stoats-turn-white-in-winter",
+      "publishedAt": "2027-01-01T06:00:13",
+      "content": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Country diary: The flight of the fulmar is an antidote to the gloom | Mark Cocker",
+      "description": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformativeThe tide was out at this old fishing port, but the rain was in for the day. Sweeping puls...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/country-diary-the-flight-of-the-fulmar-is-an-antidote-to-the-gloom",
+      "publishedAt": "2027-01-01T05:30:10",
+      "content": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformativeThe tide was out at this old fishing port, but the rain was in for the day. Sweeping puls..."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:52:11",
+      "content": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T02:43:08",
+      "content": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+    },
+    {
+      "source": {
+        "name": "New York Times"
+      },
+      "author": "New York Times",
+      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+      "description": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+      "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+      "publishedAt": "2026-12-31T21:26:24",
+      "content": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "description": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T19:11:20",
+      "content": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "description": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "publishedAt": "2026-12-31T14:49:08",
+      "content": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco..."
     },
     {
       "source": {
@@ -111,83 +276,6 @@
       "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
       "publishedAt": "2026-12-30T20:33:21",
       "content": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T13:29:33",
-      "content": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-      "description": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region.",
-      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-      "publishedAt": "2026-12-31T12:00:50",
-      "content": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Wildcats breed in English countryside for first time in more than a century",
-      "description": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wildWildcats have bred freely in the English countryside for the first time since they...",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-      "publishedAt": "2026-12-31T07:00:45",
-      "content": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wildWildcats have bred freely in the English countryside for the first time since they..."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "description": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T06:52:41",
-      "content": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller | Eben Muse",
-      "description": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demandMountains, to most, are timeless, unchanging.",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
-      "publishedAt": "2026-12-31T05:30:41",
-      "content": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demandMountains, to most, are timeless, unchanging."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T02:19:56",
-      "content": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T00:10:50",
-      "content": "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
     },
     {
       "source": {
@@ -257,6 +345,17 @@
     },
     {
       "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+      "description": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt...",
+      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+      "publishedAt": "2026-12-30T09:55:00",
+      "content": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt..."
+    },
+    {
+      "source": {
         "name": "CSRWire"
       },
       "author": "CSRWire",
@@ -290,61 +389,6 @@
     },
     {
       "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T12:01:59",
-      "content": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
-      "description": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt...",
-      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
-      "publishedAt": "2026-12-30T09:55:00",
-      "content": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt..."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
-      "description": "Captive: Thirteenth in a series about the wildlife trade.",
-      "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
-      "publishedAt": "2026-12-29T10:00:00",
-      "content": "Captive: Thirteenth in a series about the wildlife trade."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
-      "description": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the...",
-      "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
-      "publishedAt": "2026-12-29T09:55:00",
-      "content": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
-      "description": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteriesRachel Speakman was filling up her car near her home in Widnes when she saw it. “A massiv...",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
-      "publishedAt": "2026-12-29T05:00:41",
-      "content": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteriesRachel Speakman was filling up her car near her home in Widnes when she saw it. “A massiv..."
-    },
-    {
-      "source": {
         "name": "Inside Climate News"
       },
       "author": "Inside Climate News",
@@ -364,17 +408,6 @@
       "url": "https://csrwire.com/press-release/being-bridge-celebrating-ciscos-community-impact-champions/",
       "publishedAt": "2026-12-28T10:00:00",
       "content": "Each December, a stack of letters filled with Christmas wishes makes its way to Cisco’s office in Kraków, Poland."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "description": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d...",
-      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "publishedAt": "2026-12-28T09:56:40",
-      "content": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastropheAfter the world’s hottest summer since records began in 1850, the d..."
     }
   ]
 }
