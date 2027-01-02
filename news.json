@@ -15,6 +15,17 @@
     },
     {
       "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "description": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T06:50:25",
+      "content": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027."
+    },
+    {
+      "source": {
         "name": "Ecotextile"
       },
       "author": "Ecotextile",
@@ -23,17 +34,6 @@
       "url": "https://www.ecotextile.com/2026123168382/news/legislation/france-tightens-rules-on-used-clothing-exports/",
       "publishedAt": "2026-12-31T16:12:59",
       "content": "France will tighten checks on used clothing exports and raise textile recycling targets, while its ultra-fast fashion advertising ban faces \nThe post France tightens rules on used clothing exports ..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Could we fix the climate crisis by 2050? This is what it would take",
-      "description": "Humanity could turn things around and temperatures could start falling by 2050.",
-      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-      "publishedAt": "2027-01-01T07:00:13",
-      "content": "Humanity could turn things around and temperatures could start falling by 2050."
     },
     {
       "source": {
@@ -51,11 +51,22 @@
         "name": "The Guardian"
       },
       "author": "The Guardian",
-      "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-      "description": "With Cop31 stalled, legal action is proving more effective in holding polluters to accountThe Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels....",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
-      "publishedAt": "2026-12-31T13:30:45",
-      "content": "With Cop31 stalled, legal action is proving more effective in holding polluters to accountThe Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels...."
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "description": "Humanity could turn things around and temperatures could start falling by 2050.",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "publishedAt": "2027-01-01T07:00:13",
+      "content": "Humanity could turn things around and temperatures could start falling by 2050."
+    },
+    {
+      "source": {
+        "name": "ESG Today"
+      },
+      "author": "ESG Today",
+      "title": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe",
+      "description": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331",
+      "url": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe",
+      "publishedAt": "2026-12-28T13:22:55",
+      "content": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331"
     },
     {
       "source": {
@@ -81,28 +92,6 @@
     },
     {
       "source": {
-        "name": "ESG Today"
-      },
-      "author": "ESG Today",
-      "title": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe",
-      "description": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331",
-      "url": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe",
-      "publishedAt": "2026-12-28T13:22:55",
-      "content": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331"
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-      "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
-      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-      "publishedAt": "2027-01-01T08:00:13",
-      "content": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im..."
-    },
-    {
-      "source": {
         "name": "New York Times"
       },
       "author": "New York Times",
@@ -117,21 +106,65 @@
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T13:10:09",
-      "content": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T11:21:44",
+      "content": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said."
+    },
+    {
+      "source": {
+        "name": "Inside Climate News"
+      },
+      "author": "Inside Climate News",
+      "title": "Can Plant-Based Meat Make a Comeback?",
+      "description": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring.",
+      "url": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+      "publishedAt": "2027-01-02T10:00:00",
+      "content": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+      "description": "Where once fumes filled the air, most journeys in French capital are now on foot.",
+      "url": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+      "publishedAt": "2027-01-02T08:00:43",
+      "content": "Where once fumes filled the air, most journeys in French capital are now on foot."
     },
     {
       "source": {
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "description": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T22:23:24",
+      "content": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T21:48:47",
+      "content": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+    },
+    {
+      "source": {
+        "name": "BBC"
+      },
+      "author": "BBC",
+      "title": "Kashmir avalanches kill at least 72 people",
       "description": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:53:42",
+      "publishedAt": "2027-01-01T18:29:39",
       "content": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
     },
     {
@@ -139,99 +172,44 @@
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "Meteor shower to light up sky",
-      "description": "Meteor shower lights up sky",
-      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T06:39:03",
-      "content": "Meteor shower lights up sky"
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-      "description": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular...",
-      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-      "publishedAt": "2027-01-01T06:00:13",
-      "content": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Why stoats turn white in winter",
-      "description": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre...",
-      "url": "https://www.theguardian.com/news/2027/jan/01/why-stoats-turn-white-in-winter",
-      "publishedAt": "2027-01-01T06:00:13",
-      "content": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre..."
-    },
-    {
-      "source": {
-        "name": "The Guardian"
-      },
-      "author": "The Guardian",
-      "title": "Country diary: The flight of the fulmar is an antidote to the gloom | Mark Cocker",
-      "description": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformativeThe tide was out at this old fishing port, but the rain was in for the day. Sweeping puls...",
-      "url": "https://www.theguardian.com/environment/2027/jan/01/country-diary-the-flight-of-the-fulmar-is-an-antidote-to-the-gloom",
-      "publishedAt": "2027-01-01T05:30:10",
-      "content": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformativeThe tide was out at this old fishing port, but the rain was in for the day. Sweeping puls..."
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "description": "Search and rescue operations are taking place after avalanches struck a valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:44:05",
+      "content": "Search and rescue operations are taking place after avalanches struck a valley."
     },
     {
       "source": {
         "name": "BBC"
       },
       "author": "BBC",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:52:11",
-      "content": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T02:43:08",
-      "content": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-    },
-    {
-      "source": {
-        "name": "New York Times"
-      },
-      "author": "New York Times",
-      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-      "description": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
-      "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-      "publishedAt": "2026-12-31T21:26:24",
-      "content": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather."
-    },
-    {
-      "source": {
-        "name": "BBC"
-      },
-      "author": "BBC",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "description": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T19:11:20",
-      "content": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T17:37:50",
+      "content": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
     },
     {
       "source": {
         "name": "The Guardian"
       },
       "author": "The Guardian",
-      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-      "description": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco...",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-      "publishedAt": "2026-12-31T14:49:08",
-      "content": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco..."
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "description": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK governmen...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "publishedAt": "2027-01-01T13:00:20",
+      "content": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK governmen..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "publishedAt": "2027-01-01T08:00:13",
+      "content": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im..."
     },
     {
       "source": {
@@ -276,6 +254,50 @@
       "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
       "publishedAt": "2026-12-30T20:33:21",
       "content": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "description": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular...",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "publishedAt": "2027-01-01T06:00:13",
+      "content": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon BriefDecades of falling electricity use have come to an end in Great Britain after the growing popular..."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Why stoats turn white in winter",
+      "description": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre...",
+      "url": "https://www.theguardian.com/news/2027/jan/01/why-stoats-turn-white-in-winter",
+      "publishedAt": "2027-01-01T06:00:13",
+      "content": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapesSnow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabbits, mice, squirre..."
+    },
+    {
+      "source": {
+        "name": "New York Times"
+      },
+      "author": "New York Times",
+      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+      "description": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+      "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+      "publishedAt": "2026-12-31T21:26:24",
+      "content": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather."
+    },
+    {
+      "source": {
+        "name": "The Guardian"
+      },
+      "author": "The Guardian",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "description": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco...",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "publishedAt": "2026-12-31T14:49:08",
+      "content": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram  More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.The reco..."
     },
     {
       "source": {
@@ -345,17 +367,6 @@
     },
     {
       "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
-      "description": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt...",
-      "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
-      "publishedAt": "2026-12-30T09:55:00",
-      "content": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adopt..."
-    },
-    {
-      "source": {
         "name": "CSRWire"
       },
       "author": "CSRWire",
@@ -386,17 +397,6 @@
       "url": "https://csrwire.com/press-release/meet-pepsico-associates-powering-social-impact-2026/",
       "publishedAt": "2026-12-29T09:05:00",
       "content": "Social impact at PepsiCo starts with people. They’re employees who live and work in the communities they serve, who listen first, get close to what their neighbors need and work side by side to help."
-    },
-    {
-      "source": {
-        "name": "Inside Climate News"
-      },
-      "author": "Inside Climate News",
-      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
-      "description": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi...",
-      "url": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
-      "publishedAt": "2026-12-28T10:15:00",
-      "content": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement wi..."
     },
     {
       "source": {
